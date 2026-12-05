@@ -1,0 +1,2404 @@
+{
+  "words": [
+    {
+      "word": "Now go back to that Wednesday in September 2025, and those four hundred and fifty-five billion dollars of contracts.",
+      "offsetSec": 0.0,
+      "durationSec": 5.9,
+      "frame": 0
+    },
+    {
+      "word": "The biggest single piece came from one customer, OpenAI, which agreed to buy about three hundred billion dollars of computing from Oracle over roughly five years, starting in 2027.",
+      "offsetSec": 6.46,
+      "durationSec": 9.66,
+      "frame": 194
+    },
+    {
+      "word": "To run it takes about four and a half gigawatts of power.",
+      "offsetSec": 16.66,
+      "durationSec": 3.06,
+      "frame": 500
+    },
+    {
+      "word": "By one estimate, that's enough for four million homes.",
+      "offsetSec": 20.2,
+      "durationSec": 2.68,
+      "frame": 606
+    },
+    {
+      "word": "Analysts were quick to point out that OpenAI was bringing in about ten billion dollars a year at the time.",
+      "offsetSec": 23.7,
+      "durationSec": 4.54,
+      "frame": 711
+    },
+    {
+      "word": "That is a very big promise from a single customer.",
+      "offsetSec": 28.24,
+      "durationSec": 3.06,
+      "frame": 847
+    },
+    {
+      "word": "In 2026, investors started to think so too.",
+      "offsetSec": 31.84,
+      "durationSec": 2.5,
+      "frame": 955
+    },
+    {
+      "word": "Oracle borrows heavily to build the data centers it has promised.",
+      "offsetSec": 34.78,
+      "durationSec": 2.78,
+      "frame": 1043
+    },
+    {
+      "word": "In July, the ratings agency S&P cuts its credit rating to one step above junk.",
+      "offsetSec": 38.1,
+      "durationSec": 4.42,
+      "frame": 1143
+    },
+    {
+      "word": "From June, Oracle's stock falls by nearly half.",
+      "offsetSec": 43.08,
+      "durationSec": 2.74,
+      "frame": 1292
+    },
+    {
+      "word": "By November 2026, the man who was the richest person on Earth for an afternoon is no longer even in the top ten.",
+      "offsetSec": 46.36,
+      "durationSec": 5.72,
+      "frame": 1391
+    },
+    {
+      "word": "On Bloomberg's index, about two hundred and fifty billion dollars of his fortune is gone.",
+      "offsetSec": 52.48,
+      "durationSec": 4.42,
+      "frame": 1574
+    },
+    {
+      "word": "And he's still raising the stakes.",
+      "offsetSec": 57.5,
+      "durationSec": 1.56,
+      "frame": 1725
+    },
+    {
+      "word": "In October, his son David's company, Paramount, completes its takeover of Warner Bros.",
+      "offsetSec": 59.6,
+      "durationSec": 3.94,
+      "frame": 1788
+    },
+    {
+      "word": "Discovery, with Larry Ellison personally guaranteeing more than forty billion dollars of it.",
+      "offsetSec": 63.54,
+      "durationSec": 4.7,
+      "frame": 1906
+    },
+    {
+      "word": "To be fair, the contracts are real and signed, and Oracle says its building is on track.",
+      "offsetSec": 68.64,
+      "durationSec": 4.6,
+      "frame": 2059
+    },
+    {
+      "word": "Nobody knows yet whether this ends like 1990, or like that network computer: wrong about the timing, right about the future.",
+      "offsetSec": 73.94,
+      "durationSec": 6.28,
+      "frame": 2218
+    },
+    {
+      "word": "But look at the pattern.",
+      "offsetSec": 80.86,
+      "durationSec": 0.86,
+      "frame": 2426
+    },
+    {
+      "word": "A database promised to the CIA before it was written.",
+      "offsetSec": 82.2,
+      "durationSec": 2.52,
+      "frame": 2466
+    },
+    {
+      "word": "Sales counted before the software shipped.",
+      "offsetSec": 84.72,
+      "durationSec": 2.22,
+      "frame": 2542
+    },
+    {
+      "word": "A network computer pitched years before the world was ready.",
+      "offsetSec": 87.56,
+      "durationSec": 2.56,
+      "frame": 2627
+    },
+    {
+      "word": "A fortune built on contracts for computers that didn't exist yet.",
+      "offsetSec": 90.62,
+      "durationSec": 3.06,
+      "frame": 2719
+    },
+    {
+      "word": "Larry Ellison has always been more seller than builder.",
+      "offsetSec": 94.6,
+      "durationSec": 2.3,
+      "frame": 2838
+    },
+    {
+      "word": "He sells the future first, then races to build it before the bill arrives.",
+      "offsetSec": 97.36,
+      "durationSec": 3.34,
+      "frame": 2921
+    },
+    {
+      "word": "Twice, the bill got there first.",
+      "offsetSec": 101.4,
+      "durationSec": 1.58,
+      "frame": 3042
+    },
+    {
+      "word": "This time, it's already on its way, and he's eighty-two.",
+      "offsetSec": 103.44,
+      "durationSec": 2.94,
+      "frame": 3103
+    },
+    {
+      "word": "Somewhere outside Abilene, Texas, rows of giant computer halls hum under the West Texas sky.",
+      "offsetSec": 107.26,
+      "durationSec": 4.6,
+      "frame": 3218
+    },
+    {
+      "word": "Whether they turn out to be the future he sold, or the bill for it, depends on one thing: whether the future shows up on time.",
+      "offsetSec": 112.42,
+      "durationSec": 6.76,
+      "frame": 3373
+    }
+  ],
+  "wordTimings": [
+    {
+      "word": "Now",
+      "offsetSec": 0.0,
+      "durationSec": 0.12,
+      "frame": 0
+    },
+    {
+      "word": "go",
+      "offsetSec": 0.12,
+      "durationSec": 0.2,
+      "frame": 4
+    },
+    {
+      "word": "back",
+      "offsetSec": 0.32,
+      "durationSec": 0.18,
+      "frame": 10
+    },
+    {
+      "word": "to",
+      "offsetSec": 0.5,
+      "durationSec": 0.12,
+      "frame": 15
+    },
+    {
+      "word": "that",
+      "offsetSec": 0.62,
+      "durationSec": 0.14,
+      "frame": 19
+    },
+    {
+      "word": "Wednesday",
+      "offsetSec": 0.76,
+      "durationSec": 0.38,
+      "frame": 23
+    },
+    {
+      "word": "in",
+      "offsetSec": 1.14,
+      "durationSec": 0.34,
+      "frame": 34
+    },
+    {
+      "word": "September",
+      "offsetSec": 1.48,
+      "durationSec": 0.32,
+      "frame": 44
+    },
+    {
+      "word": "2025,",
+      "offsetSec": 1.8,
+      "durationSec": 0.68,
+      "frame": 54
+    },
+    {
+      "word": "and",
+      "offsetSec": 2.48,
+      "durationSec": 0.46,
+      "frame": 74
+    },
+    {
+      "word": "those",
+      "offsetSec": 2.94,
+      "durationSec": 0.14,
+      "frame": 88
+    },
+    {
+      "word": "four",
+      "offsetSec": 3.08,
+      "durationSec": 0.25,
+      "frame": 92
+    },
+    {
+      "word": "hundred",
+      "offsetSec": 3.33,
+      "durationSec": 0.25,
+      "frame": 100
+    },
+    {
+      "word": "and",
+      "offsetSec": 3.58,
+      "durationSec": 0.0,
+      "frame": 107
+    },
+    {
+      "word": "fifty-five",
+      "offsetSec": 3.58,
+      "durationSec": 0.5,
+      "frame": 107
+    },
+    {
+      "word": "billion",
+      "offsetSec": 4.08,
+      "durationSec": 0.78,
+      "frame": 122
+    },
+    {
+      "word": "dollars",
+      "offsetSec": 4.86,
+      "durationSec": 0.0,
+      "frame": 146
+    },
+    {
+      "word": "of",
+      "offsetSec": 4.86,
+      "durationSec": 0.66,
+      "frame": 146
+    },
+    {
+      "word": "contracts.",
+      "offsetSec": 5.52,
+      "durationSec": 0.38,
+      "frame": 166
+    },
+    {
+      "word": "The",
+      "offsetSec": 6.46,
+      "durationSec": 0.16,
+      "frame": 194
+    },
+    {
+      "word": "biggest",
+      "offsetSec": 6.62,
+      "durationSec": 0.26,
+      "frame": 199
+    },
+    {
+      "word": "single",
+      "offsetSec": 6.88,
+      "durationSec": 0.3,
+      "frame": 206
+    },
+    {
+      "word": "piece",
+      "offsetSec": 7.18,
+      "durationSec": 0.38,
+      "frame": 215
+    },
+    {
+      "word": "came",
+      "offsetSec": 7.56,
+      "durationSec": 0.3,
+      "frame": 227
+    },
+    {
+      "word": "from",
+      "offsetSec": 7.86,
+      "durationSec": 0.22,
+      "frame": 236
+    },
+    {
+      "word": "one",
+      "offsetSec": 8.08,
+      "durationSec": 0.24,
+      "frame": 242
+    },
+    {
+      "word": "customer,",
+      "offsetSec": 8.32,
+      "durationSec": 0.4,
+      "frame": 250
+    },
+    {
+      "word": "OpenAI,",
+      "offsetSec": 9.24,
+      "durationSec": 0.32,
+      "frame": 277
+    },
+    {
+      "word": "which",
+      "offsetSec": 10.1,
+      "durationSec": 0.12,
+      "frame": 303
+    },
+    {
+      "word": "agreed",
+      "offsetSec": 10.22,
+      "durationSec": 0.26,
+      "frame": 307
+    },
+    {
+      "word": "to",
+      "offsetSec": 10.48,
+      "durationSec": 0.2,
+      "frame": 314
+    },
+    {
+      "word": "buy",
+      "offsetSec": 10.68,
+      "durationSec": 0.16,
+      "frame": 320
+    },
+    {
+      "word": "about",
+      "offsetSec": 10.84,
+      "durationSec": 0.22,
+      "frame": 325
+    },
+    {
+      "word": "three",
+      "offsetSec": 11.06,
+      "durationSec": 0.37,
+      "frame": 332
+    },
+    {
+      "word": "hundred",
+      "offsetSec": 11.43,
+      "durationSec": 0.37,
+      "frame": 343
+    },
+    {
+      "word": "billion",
+      "offsetSec": 11.8,
+      "durationSec": 0.4,
+      "frame": 354
+    },
+    {
+      "word": "dollars",
+      "offsetSec": 12.2,
+      "durationSec": 0.0,
+      "frame": 366
+    },
+    {
+      "word": "of",
+      "offsetSec": 12.2,
+      "durationSec": 0.54,
+      "frame": 366
+    },
+    {
+      "word": "computing",
+      "offsetSec": 12.74,
+      "durationSec": 0.32,
+      "frame": 382
+    },
+    {
+      "word": "from",
+      "offsetSec": 13.06,
+      "durationSec": 0.24,
+      "frame": 392
+    },
+    {
+      "word": "Oracle",
+      "offsetSec": 13.3,
+      "durationSec": 0.28,
+      "frame": 399
+    },
+    {
+      "word": "over",
+      "offsetSec": 13.58,
+      "durationSec": 0.32,
+      "frame": 407
+    },
+    {
+      "word": "roughly",
+      "offsetSec": 13.9,
+      "durationSec": 0.36,
+      "frame": 417
+    },
+    {
+      "word": "five",
+      "offsetSec": 14.26,
+      "durationSec": 0.32,
+      "frame": 428
+    },
+    {
+      "word": "years,",
+      "offsetSec": 14.58,
+      "durationSec": 0.34,
+      "frame": 437
+    },
+    {
+      "word": "starting",
+      "offsetSec": 14.98,
+      "durationSec": 0.28,
+      "frame": 449
+    },
+    {
+      "word": "in",
+      "offsetSec": 15.26,
+      "durationSec": 0.16,
+      "frame": 458
+    },
+    {
+      "word": "2027.",
+      "offsetSec": 15.42,
+      "durationSec": 0.7,
+      "frame": 463
+    },
+    {
+      "word": "To",
+      "offsetSec": 16.66,
+      "durationSec": 0.2,
+      "frame": 500
+    },
+    {
+      "word": "run",
+      "offsetSec": 16.86,
+      "durationSec": 0.14,
+      "frame": 506
+    },
+    {
+      "word": "it",
+      "offsetSec": 17.0,
+      "durationSec": 0.18,
+      "frame": 510
+    },
+    {
+      "word": "takes",
+      "offsetSec": 17.18,
+      "durationSec": 0.28,
+      "frame": 515
+    },
+    {
+      "word": "about",
+      "offsetSec": 17.46,
+      "durationSec": 0.22,
+      "frame": 524
+    },
+    {
+      "word": "four",
+      "offsetSec": 17.68,
+      "durationSec": 0.38,
+      "frame": 530
+    },
+    {
+      "word": "and",
+      "offsetSec": 18.06,
+      "durationSec": 0.14,
+      "frame": 542
+    },
+    {
+      "word": "a",
+      "offsetSec": 18.2,
+      "durationSec": 0.18,
+      "frame": 546
+    },
+    {
+      "word": "half",
+      "offsetSec": 18.38,
+      "durationSec": 0.18,
+      "frame": 551
+    },
+    {
+      "word": "gigawatts",
+      "offsetSec": 18.56,
+      "durationSec": 0.56,
+      "frame": 557
+    },
+    {
+      "word": "of",
+      "offsetSec": 19.12,
+      "durationSec": 0.3,
+      "frame": 574
+    },
+    {
+      "word": "power.",
+      "offsetSec": 19.42,
+      "durationSec": 0.3,
+      "frame": 583
+    },
+    {
+      "word": "By",
+      "offsetSec": 20.2,
+      "durationSec": 0.12,
+      "frame": 606
+    },
+    {
+      "word": "one",
+      "offsetSec": 20.32,
+      "durationSec": 0.18,
+      "frame": 610
+    },
+    {
+      "word": "estimate,",
+      "offsetSec": 20.5,
+      "durationSec": 0.3,
+      "frame": 615
+    },
+    {
+      "word": "that's",
+      "offsetSec": 20.94,
+      "durationSec": 0.24,
+      "frame": 628
+    },
+    {
+      "word": "enough",
+      "offsetSec": 21.18,
+      "durationSec": 0.16,
+      "frame": 635
+    },
+    {
+      "word": "for",
+      "offsetSec": 21.34,
+      "durationSec": 0.2,
+      "frame": 640
+    },
+    {
+      "word": "four",
+      "offsetSec": 21.54,
+      "durationSec": 0.36,
+      "frame": 646
+    },
+    {
+      "word": "million",
+      "offsetSec": 21.9,
+      "durationSec": 0.44,
+      "frame": 657
+    },
+    {
+      "word": "homes.",
+      "offsetSec": 22.34,
+      "durationSec": 0.54,
+      "frame": 670
+    },
+    {
+      "word": "Analysts",
+      "offsetSec": 23.7,
+      "durationSec": 0.42,
+      "frame": 711
+    },
+    {
+      "word": "were",
+      "offsetSec": 24.12,
+      "durationSec": 0.2,
+      "frame": 724
+    },
+    {
+      "word": "quick",
+      "offsetSec": 24.32,
+      "durationSec": 0.18,
+      "frame": 730
+    },
+    {
+      "word": "to",
+      "offsetSec": 24.5,
+      "durationSec": 0.14,
+      "frame": 735
+    },
+    {
+      "word": "point",
+      "offsetSec": 24.64,
+      "durationSec": 0.16,
+      "frame": 739
+    },
+    {
+      "word": "out",
+      "offsetSec": 24.8,
+      "durationSec": 0.2,
+      "frame": 744
+    },
+    {
+      "word": "that",
+      "offsetSec": 25.0,
+      "durationSec": 0.18,
+      "frame": 750
+    },
+    {
+      "word": "OpenAI",
+      "offsetSec": 25.18,
+      "durationSec": 0.48,
+      "frame": 755
+    },
+    {
+      "word": "was",
+      "offsetSec": 25.66,
+      "durationSec": 0.26,
+      "frame": 770
+    },
+    {
+      "word": "bringing",
+      "offsetSec": 25.92,
+      "durationSec": 0.24,
+      "frame": 778
+    },
+    {
+      "word": "in",
+      "offsetSec": 26.16,
+      "durationSec": 0.18,
+      "frame": 785
+    },
+    {
+      "word": "about",
+      "offsetSec": 26.34,
+      "durationSec": 0.18,
+      "frame": 790
+    },
+    {
+      "word": "ten",
+      "offsetSec": 26.52,
+      "durationSec": 0.38,
+      "frame": 796
+    },
+    {
+      "word": "billion",
+      "offsetSec": 26.9,
+      "durationSec": 0.36,
+      "frame": 807
+    },
+    {
+      "word": "dollars",
+      "offsetSec": 27.26,
+      "durationSec": 0.0,
+      "frame": 818
+    },
+    {
+      "word": "a",
+      "offsetSec": 27.26,
+      "durationSec": 0.38,
+      "frame": 818
+    },
+    {
+      "word": "year",
+      "offsetSec": 27.64,
+      "durationSec": 0.16,
+      "frame": 829
+    },
+    {
+      "word": "at",
+      "offsetSec": 27.8,
+      "durationSec": 0.14,
+      "frame": 834
+    },
+    {
+      "word": "the",
+      "offsetSec": 27.94,
+      "durationSec": 0.08,
+      "frame": 838
+    },
+    {
+      "word": "time.",
+      "offsetSec": 28.02,
+      "durationSec": 0.22,
+      "frame": 841
+    },
+    {
+      "word": "That",
+      "offsetSec": 28.24,
+      "durationSec": 0.52,
+      "frame": 847
+    },
+    {
+      "word": "is",
+      "offsetSec": 28.76,
+      "durationSec": 0.14,
+      "frame": 863
+    },
+    {
+      "word": "a",
+      "offsetSec": 28.9,
+      "durationSec": 0.32,
+      "frame": 867
+    },
+    {
+      "word": "very",
+      "offsetSec": 29.22,
+      "durationSec": 0.22,
+      "frame": 877
+    },
+    {
+      "word": "big",
+      "offsetSec": 29.44,
+      "durationSec": 0.24,
+      "frame": 883
+    },
+    {
+      "word": "promise",
+      "offsetSec": 29.68,
+      "durationSec": 0.34,
+      "frame": 890
+    },
+    {
+      "word": "from",
+      "offsetSec": 30.02,
+      "durationSec": 0.28,
+      "frame": 901
+    },
+    {
+      "word": "a",
+      "offsetSec": 30.3,
+      "durationSec": 0.16,
+      "frame": 909
+    },
+    {
+      "word": "single",
+      "offsetSec": 30.46,
+      "durationSec": 0.4,
+      "frame": 914
+    },
+    {
+      "word": "customer.",
+      "offsetSec": 30.86,
+      "durationSec": 0.44,
+      "frame": 926
+    },
+    {
+      "word": "In",
+      "offsetSec": 31.84,
+      "durationSec": 0.08,
+      "frame": 955
+    },
+    {
+      "word": "2026,",
+      "offsetSec": 31.92,
+      "durationSec": 0.78,
+      "frame": 958
+    },
+    {
+      "word": "investors",
+      "offsetSec": 33.04,
+      "durationSec": 0.16,
+      "frame": 991
+    },
+    {
+      "word": "started",
+      "offsetSec": 33.2,
+      "durationSec": 0.42,
+      "frame": 996
+    },
+    {
+      "word": "to",
+      "offsetSec": 33.62,
+      "durationSec": 0.16,
+      "frame": 1009
+    },
+    {
+      "word": "think",
+      "offsetSec": 33.78,
+      "durationSec": 0.12,
+      "frame": 1013
+    },
+    {
+      "word": "so",
+      "offsetSec": 33.9,
+      "durationSec": 0.2,
+      "frame": 1017
+    },
+    {
+      "word": "too.",
+      "offsetSec": 34.1,
+      "durationSec": 0.24,
+      "frame": 1023
+    },
+    {
+      "word": "Oracle",
+      "offsetSec": 34.78,
+      "durationSec": 0.26,
+      "frame": 1043
+    },
+    {
+      "word": "borrows",
+      "offsetSec": 35.04,
+      "durationSec": 0.52,
+      "frame": 1051
+    },
+    {
+      "word": "heavily",
+      "offsetSec": 35.56,
+      "durationSec": 0.3,
+      "frame": 1067
+    },
+    {
+      "word": "to",
+      "offsetSec": 35.86,
+      "durationSec": 0.34,
+      "frame": 1076
+    },
+    {
+      "word": "build",
+      "offsetSec": 36.2,
+      "durationSec": 0.14,
+      "frame": 1086
+    },
+    {
+      "word": "the",
+      "offsetSec": 36.34,
+      "durationSec": 0.18,
+      "frame": 1090
+    },
+    {
+      "word": "data",
+      "offsetSec": 36.52,
+      "durationSec": 0.2,
+      "frame": 1096
+    },
+    {
+      "word": "centers",
+      "offsetSec": 36.72,
+      "durationSec": 0.24,
+      "frame": 1102
+    },
+    {
+      "word": "it",
+      "offsetSec": 36.96,
+      "durationSec": 0.18,
+      "frame": 1109
+    },
+    {
+      "word": "has",
+      "offsetSec": 37.14,
+      "durationSec": 0.14,
+      "frame": 1114
+    },
+    {
+      "word": "promised.",
+      "offsetSec": 37.28,
+      "durationSec": 0.28,
+      "frame": 1118
+    },
+    {
+      "word": "In",
+      "offsetSec": 38.1,
+      "durationSec": 0.14,
+      "frame": 1143
+    },
+    {
+      "word": "July,",
+      "offsetSec": 38.24,
+      "durationSec": 0.24,
+      "frame": 1147
+    },
+    {
+      "word": "the",
+      "offsetSec": 38.74,
+      "durationSec": 0.08,
+      "frame": 1162
+    },
+    {
+      "word": "ratings",
+      "offsetSec": 38.82,
+      "durationSec": 0.26,
+      "frame": 1165
+    },
+    {
+      "word": "agency",
+      "offsetSec": 39.08,
+      "durationSec": 0.4,
+      "frame": 1172
+    },
+    {
+      "word": "S&P",
+      "offsetSec": 39.48,
+      "durationSec": 0.24,
+      "frame": 1184
+    },
+    {
+      "word": "cuts",
+      "offsetSec": 40.04,
+      "durationSec": 0.4,
+      "frame": 1201
+    },
+    {
+      "word": "its",
+      "offsetSec": 40.44,
+      "durationSec": 0.22,
+      "frame": 1213
+    },
+    {
+      "word": "credit",
+      "offsetSec": 40.66,
+      "durationSec": 0.22,
+      "frame": 1220
+    },
+    {
+      "word": "rating",
+      "offsetSec": 40.88,
+      "durationSec": 0.34,
+      "frame": 1226
+    },
+    {
+      "word": "to",
+      "offsetSec": 41.22,
+      "durationSec": 0.22,
+      "frame": 1237
+    },
+    {
+      "word": "one",
+      "offsetSec": 41.44,
+      "durationSec": 0.26,
+      "frame": 1243
+    },
+    {
+      "word": "step",
+      "offsetSec": 41.7,
+      "durationSec": 0.3,
+      "frame": 1251
+    },
+    {
+      "word": "above",
+      "offsetSec": 42.0,
+      "durationSec": 0.26,
+      "frame": 1260
+    },
+    {
+      "word": "junk.",
+      "offsetSec": 42.26,
+      "durationSec": 0.26,
+      "frame": 1268
+    },
+    {
+      "word": "From",
+      "offsetSec": 43.08,
+      "durationSec": 0.2,
+      "frame": 1292
+    },
+    {
+      "word": "June,",
+      "offsetSec": 43.28,
+      "durationSec": 0.28,
+      "frame": 1298
+    },
+    {
+      "word": "Oracle's",
+      "offsetSec": 43.94,
+      "durationSec": 0.18,
+      "frame": 1318
+    },
+    {
+      "word": "stock",
+      "offsetSec": 44.12,
+      "durationSec": 0.4,
+      "frame": 1324
+    },
+    {
+      "word": "falls",
+      "offsetSec": 44.52,
+      "durationSec": 0.38,
+      "frame": 1336
+    },
+    {
+      "word": "by",
+      "offsetSec": 44.9,
+      "durationSec": 0.24,
+      "frame": 1347
+    },
+    {
+      "word": "nearly",
+      "offsetSec": 45.14,
+      "durationSec": 0.28,
+      "frame": 1354
+    },
+    {
+      "word": "half.",
+      "offsetSec": 45.42,
+      "durationSec": 0.4,
+      "frame": 1363
+    },
+    {
+      "word": "By",
+      "offsetSec": 46.36,
+      "durationSec": 0.12,
+      "frame": 1391
+    },
+    {
+      "word": "November",
+      "offsetSec": 46.48,
+      "durationSec": 0.24,
+      "frame": 1394
+    },
+    {
+      "word": "2026,",
+      "offsetSec": 46.72,
+      "durationSec": 0.76,
+      "frame": 1402
+    },
+    {
+      "word": "the",
+      "offsetSec": 47.8,
+      "durationSec": 0.08,
+      "frame": 1434
+    },
+    {
+      "word": "man",
+      "offsetSec": 47.88,
+      "durationSec": 0.16,
+      "frame": 1436
+    },
+    {
+      "word": "who",
+      "offsetSec": 48.04,
+      "durationSec": 0.16,
+      "frame": 1441
+    },
+    {
+      "word": "was",
+      "offsetSec": 48.2,
+      "durationSec": 0.1,
+      "frame": 1446
+    },
+    {
+      "word": "the",
+      "offsetSec": 48.3,
+      "durationSec": 0.16,
+      "frame": 1449
+    },
+    {
+      "word": "richest",
+      "offsetSec": 48.46,
+      "durationSec": 0.2,
+      "frame": 1454
+    },
+    {
+      "word": "person",
+      "offsetSec": 48.66,
+      "durationSec": 0.36,
+      "frame": 1460
+    },
+    {
+      "word": "on",
+      "offsetSec": 49.02,
+      "durationSec": 0.24,
+      "frame": 1471
+    },
+    {
+      "word": "Earth",
+      "offsetSec": 49.26,
+      "durationSec": 0.18,
+      "frame": 1478
+    },
+    {
+      "word": "for",
+      "offsetSec": 49.44,
+      "durationSec": 0.2,
+      "frame": 1483
+    },
+    {
+      "word": "an",
+      "offsetSec": 49.64,
+      "durationSec": 0.1,
+      "frame": 1489
+    },
+    {
+      "word": "afternoon",
+      "offsetSec": 49.74,
+      "durationSec": 0.38,
+      "frame": 1492
+    },
+    {
+      "word": "is",
+      "offsetSec": 50.12,
+      "durationSec": 0.54,
+      "frame": 1504
+    },
+    {
+      "word": "no",
+      "offsetSec": 50.66,
+      "durationSec": 0.2,
+      "frame": 1520
+    },
+    {
+      "word": "longer",
+      "offsetSec": 50.86,
+      "durationSec": 0.2,
+      "frame": 1526
+    },
+    {
+      "word": "even",
+      "offsetSec": 51.06,
+      "durationSec": 0.36,
+      "frame": 1532
+    },
+    {
+      "word": "in",
+      "offsetSec": 51.42,
+      "durationSec": 0.16,
+      "frame": 1543
+    },
+    {
+      "word": "the",
+      "offsetSec": 51.58,
+      "durationSec": 0.1,
+      "frame": 1547
+    },
+    {
+      "word": "top",
+      "offsetSec": 51.68,
+      "durationSec": 0.16,
+      "frame": 1550
+    },
+    {
+      "word": "ten.",
+      "offsetSec": 51.84,
+      "durationSec": 0.24,
+      "frame": 1555
+    },
+    {
+      "word": "On",
+      "offsetSec": 52.48,
+      "durationSec": 0.24,
+      "frame": 1574
+    },
+    {
+      "word": "Bloomberg's",
+      "offsetSec": 52.72,
+      "durationSec": 0.46,
+      "frame": 1582
+    },
+    {
+      "word": "index,",
+      "offsetSec": 53.18,
+      "durationSec": 0.18,
+      "frame": 1595
+    },
+    {
+      "word": "about",
+      "offsetSec": 53.56,
+      "durationSec": 0.16,
+      "frame": 1607
+    },
+    {
+      "word": "two",
+      "offsetSec": 53.72,
+      "durationSec": 0.3133,
+      "frame": 1612
+    },
+    {
+      "word": "hundred",
+      "offsetSec": 54.0333,
+      "durationSec": 0.3133,
+      "frame": 1621
+    },
+    {
+      "word": "and",
+      "offsetSec": 54.3467,
+      "durationSec": 0.0,
+      "frame": 1630
+    },
+    {
+      "word": "fifty",
+      "offsetSec": 54.3467,
+      "durationSec": 0.3133,
+      "frame": 1630
+    },
+    {
+      "word": "billion",
+      "offsetSec": 54.66,
+      "durationSec": 0.58,
+      "frame": 1640
+    },
+    {
+      "word": "dollars",
+      "offsetSec": 55.24,
+      "durationSec": 0.0,
+      "frame": 1657
+    },
+    {
+      "word": "of",
+      "offsetSec": 55.24,
+      "durationSec": 0.62,
+      "frame": 1657
+    },
+    {
+      "word": "his",
+      "offsetSec": 55.86,
+      "durationSec": 0.14,
+      "frame": 1676
+    },
+    {
+      "word": "fortune",
+      "offsetSec": 56.0,
+      "durationSec": 0.28,
+      "frame": 1680
+    },
+    {
+      "word": "is",
+      "offsetSec": 56.28,
+      "durationSec": 0.34,
+      "frame": 1688
+    },
+    {
+      "word": "gone.",
+      "offsetSec": 56.62,
+      "durationSec": 0.28,
+      "frame": 1699
+    },
+    {
+      "word": "And",
+      "offsetSec": 57.5,
+      "durationSec": 0.28,
+      "frame": 1725
+    },
+    {
+      "word": "he's",
+      "offsetSec": 57.78,
+      "durationSec": 0.3,
+      "frame": 1733
+    },
+    {
+      "word": "still",
+      "offsetSec": 58.08,
+      "durationSec": 0.18,
+      "frame": 1742
+    },
+    {
+      "word": "raising",
+      "offsetSec": 58.26,
+      "durationSec": 0.3,
+      "frame": 1748
+    },
+    {
+      "word": "the",
+      "offsetSec": 58.56,
+      "durationSec": 0.2,
+      "frame": 1757
+    },
+    {
+      "word": "stakes.",
+      "offsetSec": 58.76,
+      "durationSec": 0.3,
+      "frame": 1763
+    },
+    {
+      "word": "In",
+      "offsetSec": 59.6,
+      "durationSec": 0.1,
+      "frame": 1788
+    },
+    {
+      "word": "October,",
+      "offsetSec": 59.7,
+      "durationSec": 0.34,
+      "frame": 1791
+    },
+    {
+      "word": "his",
+      "offsetSec": 60.32,
+      "durationSec": 0.08,
+      "frame": 1810
+    },
+    {
+      "word": "son",
+      "offsetSec": 60.4,
+      "durationSec": 0.22,
+      "frame": 1812
+    },
+    {
+      "word": "David's",
+      "offsetSec": 60.62,
+      "durationSec": 0.4,
+      "frame": 1819
+    },
+    {
+      "word": "company,",
+      "offsetSec": 61.02,
+      "durationSec": 0.26,
+      "frame": 1831
+    },
+    {
+      "word": "Paramount,",
+      "offsetSec": 61.28,
+      "durationSec": 0.4,
+      "frame": 1838
+    },
+    {
+      "word": "completes",
+      "offsetSec": 61.68,
+      "durationSec": 0.46,
+      "frame": 1850
+    },
+    {
+      "word": "its",
+      "offsetSec": 62.14,
+      "durationSec": 0.28,
+      "frame": 1864
+    },
+    {
+      "word": "takeover",
+      "offsetSec": 62.42,
+      "durationSec": 0.3,
+      "frame": 1873
+    },
+    {
+      "word": "of",
+      "offsetSec": 62.72,
+      "durationSec": 0.34,
+      "frame": 1882
+    },
+    {
+      "word": "Warner",
+      "offsetSec": 63.06,
+      "durationSec": 0.2,
+      "frame": 1892
+    },
+    {
+      "word": "Bros.",
+      "offsetSec": 63.26,
+      "durationSec": 0.28,
+      "frame": 1898
+    },
+    {
+      "word": "Discovery,",
+      "offsetSec": 63.54,
+      "durationSec": 0.48,
+      "frame": 1906
+    },
+    {
+      "word": "with",
+      "offsetSec": 64.02,
+      "durationSec": 0.48,
+      "frame": 1921
+    },
+    {
+      "word": "Larry",
+      "offsetSec": 64.5,
+      "durationSec": 0.26,
+      "frame": 1935
+    },
+    {
+      "word": "Ellison",
+      "offsetSec": 64.76,
+      "durationSec": 0.38,
+      "frame": 1943
+    },
+    {
+      "word": "personally",
+      "offsetSec": 65.14,
+      "durationSec": 0.64,
+      "frame": 1954
+    },
+    {
+      "word": "guaranteeing",
+      "offsetSec": 65.78,
+      "durationSec": 0.52,
+      "frame": 1973
+    },
+    {
+      "word": "more",
+      "offsetSec": 66.3,
+      "durationSec": 0.36,
+      "frame": 1989
+    },
+    {
+      "word": "than",
+      "offsetSec": 66.66,
+      "durationSec": 0.2,
+      "frame": 2000
+    },
+    {
+      "word": "forty",
+      "offsetSec": 66.86,
+      "durationSec": 0.36,
+      "frame": 2006
+    },
+    {
+      "word": "billion",
+      "offsetSec": 67.22,
+      "durationSec": 0.34,
+      "frame": 2017
+    },
+    {
+      "word": "dollars",
+      "offsetSec": 67.56,
+      "durationSec": 0.0,
+      "frame": 2027
+    },
+    {
+      "word": "of",
+      "offsetSec": 67.56,
+      "durationSec": 0.52,
+      "frame": 2027
+    },
+    {
+      "word": "it.",
+      "offsetSec": 68.08,
+      "durationSec": 0.16,
+      "frame": 2042
+    },
+    {
+      "word": "To",
+      "offsetSec": 68.64,
+      "durationSec": 0.14,
+      "frame": 2059
+    },
+    {
+      "word": "be",
+      "offsetSec": 68.78,
+      "durationSec": 0.08,
+      "frame": 2063
+    },
+    {
+      "word": "fair,",
+      "offsetSec": 68.86,
+      "durationSec": 0.26,
+      "frame": 2066
+    },
+    {
+      "word": "the",
+      "offsetSec": 69.56,
+      "durationSec": 0.08,
+      "frame": 2087
+    },
+    {
+      "word": "contracts",
+      "offsetSec": 69.64,
+      "durationSec": 0.32,
+      "frame": 2089
+    },
+    {
+      "word": "are",
+      "offsetSec": 69.96,
+      "durationSec": 0.32,
+      "frame": 2099
+    },
+    {
+      "word": "real",
+      "offsetSec": 70.28,
+      "durationSec": 0.28,
+      "frame": 2108
+    },
+    {
+      "word": "and",
+      "offsetSec": 70.56,
+      "durationSec": 0.3,
+      "frame": 2117
+    },
+    {
+      "word": "signed,",
+      "offsetSec": 70.86,
+      "durationSec": 0.3,
+      "frame": 2126
+    },
+    {
+      "word": "and",
+      "offsetSec": 71.16,
+      "durationSec": 0.58,
+      "frame": 2135
+    },
+    {
+      "word": "Oracle",
+      "offsetSec": 71.74,
+      "durationSec": 0.22,
+      "frame": 2152
+    },
+    {
+      "word": "says",
+      "offsetSec": 71.96,
+      "durationSec": 0.3,
+      "frame": 2159
+    },
+    {
+      "word": "its",
+      "offsetSec": 72.26,
+      "durationSec": 0.22,
+      "frame": 2168
+    },
+    {
+      "word": "building",
+      "offsetSec": 72.48,
+      "durationSec": 0.18,
+      "frame": 2174
+    },
+    {
+      "word": "is",
+      "offsetSec": 72.66,
+      "durationSec": 0.2,
+      "frame": 2180
+    },
+    {
+      "word": "on",
+      "offsetSec": 72.86,
+      "durationSec": 0.12,
+      "frame": 2186
+    },
+    {
+      "word": "track.",
+      "offsetSec": 72.98,
+      "durationSec": 0.26,
+      "frame": 2189
+    },
+    {
+      "word": "Nobody",
+      "offsetSec": 73.94,
+      "durationSec": 0.22,
+      "frame": 2218
+    },
+    {
+      "word": "knows",
+      "offsetSec": 74.16,
+      "durationSec": 0.28,
+      "frame": 2225
+    },
+    {
+      "word": "yet",
+      "offsetSec": 74.44,
+      "durationSec": 0.28,
+      "frame": 2233
+    },
+    {
+      "word": "whether",
+      "offsetSec": 74.72,
+      "durationSec": 0.18,
+      "frame": 2242
+    },
+    {
+      "word": "this",
+      "offsetSec": 74.9,
+      "durationSec": 0.24,
+      "frame": 2247
+    },
+    {
+      "word": "ends",
+      "offsetSec": 75.14,
+      "durationSec": 0.22,
+      "frame": 2254
+    },
+    {
+      "word": "like",
+      "offsetSec": 75.36,
+      "durationSec": 0.22,
+      "frame": 2261
+    },
+    {
+      "word": "1990,",
+      "offsetSec": 75.58,
+      "durationSec": 0.46,
+      "frame": 2267
+    },
+    {
+      "word": "or",
+      "offsetSec": 76.52,
+      "durationSec": 0.28,
+      "frame": 2296
+    },
+    {
+      "word": "like",
+      "offsetSec": 76.8,
+      "durationSec": 0.22,
+      "frame": 2304
+    },
+    {
+      "word": "that",
+      "offsetSec": 77.02,
+      "durationSec": 0.22,
+      "frame": 2311
+    },
+    {
+      "word": "network",
+      "offsetSec": 77.24,
+      "durationSec": 0.3,
+      "frame": 2317
+    },
+    {
+      "word": "computer:",
+      "offsetSec": 77.54,
+      "durationSec": 0.44,
+      "frame": 2326
+    },
+    {
+      "word": "wrong",
+      "offsetSec": 78.48,
+      "durationSec": 0.12,
+      "frame": 2354
+    },
+    {
+      "word": "about",
+      "offsetSec": 78.6,
+      "durationSec": 0.18,
+      "frame": 2358
+    },
+    {
+      "word": "the",
+      "offsetSec": 78.78,
+      "durationSec": 0.12,
+      "frame": 2363
+    },
+    {
+      "word": "timing,",
+      "offsetSec": 78.9,
+      "durationSec": 0.3,
+      "frame": 2367
+    },
+    {
+      "word": "right",
+      "offsetSec": 79.52,
+      "durationSec": 0.18,
+      "frame": 2386
+    },
+    {
+      "word": "about",
+      "offsetSec": 79.7,
+      "durationSec": 0.16,
+      "frame": 2391
+    },
+    {
+      "word": "the",
+      "offsetSec": 79.86,
+      "durationSec": 0.12,
+      "frame": 2396
+    },
+    {
+      "word": "future.",
+      "offsetSec": 79.98,
+      "durationSec": 0.24,
+      "frame": 2399
+    },
+    {
+      "word": "But",
+      "offsetSec": 80.86,
+      "durationSec": 0.2,
+      "frame": 2426
+    },
+    {
+      "word": "look",
+      "offsetSec": 81.06,
+      "durationSec": 0.14,
+      "frame": 2432
+    },
+    {
+      "word": "at",
+      "offsetSec": 81.2,
+      "durationSec": 0.1,
+      "frame": 2436
+    },
+    {
+      "word": "the",
+      "offsetSec": 81.3,
+      "durationSec": 0.1,
+      "frame": 2439
+    },
+    {
+      "word": "pattern.",
+      "offsetSec": 81.4,
+      "durationSec": 0.32,
+      "frame": 2442
+    },
+    {
+      "word": "A",
+      "offsetSec": 82.2,
+      "durationSec": 0.22,
+      "frame": 2466
+    },
+    {
+      "word": "database",
+      "offsetSec": 82.42,
+      "durationSec": 0.28,
+      "frame": 2473
+    },
+    {
+      "word": "promised",
+      "offsetSec": 82.7,
+      "durationSec": 0.38,
+      "frame": 2481
+    },
+    {
+      "word": "to",
+      "offsetSec": 83.08,
+      "durationSec": 0.26,
+      "frame": 2492
+    },
+    {
+      "word": "the",
+      "offsetSec": 83.34,
+      "durationSec": 0.14,
+      "frame": 2500
+    },
+    {
+      "word": "CIA",
+      "offsetSec": 83.48,
+      "durationSec": 0.3,
+      "frame": 2504
+    },
+    {
+      "word": "before",
+      "offsetSec": 83.78,
+      "durationSec": 0.36,
+      "frame": 2513
+    },
+    {
+      "word": "it",
+      "offsetSec": 84.14,
+      "durationSec": 0.16,
+      "frame": 2524
+    },
+    {
+      "word": "was",
+      "offsetSec": 84.3,
+      "durationSec": 0.1,
+      "frame": 2529
+    },
+    {
+      "word": "written.",
+      "offsetSec": 84.4,
+      "durationSec": 0.32,
+      "frame": 2532
+    },
+    {
+      "word": "Sales",
+      "offsetSec": 84.72,
+      "durationSec": 0.68,
+      "frame": 2542
+    },
+    {
+      "word": "counted",
+      "offsetSec": 85.4,
+      "durationSec": 0.36,
+      "frame": 2562
+    },
+    {
+      "word": "before",
+      "offsetSec": 85.76,
+      "durationSec": 0.38,
+      "frame": 2573
+    },
+    {
+      "word": "the",
+      "offsetSec": 86.14,
+      "durationSec": 0.16,
+      "frame": 2584
+    },
+    {
+      "word": "software",
+      "offsetSec": 86.3,
+      "durationSec": 0.34,
+      "frame": 2589
+    },
+    {
+      "word": "shipped.",
+      "offsetSec": 86.64,
+      "durationSec": 0.3,
+      "frame": 2599
+    },
+    {
+      "word": "A",
+      "offsetSec": 87.56,
+      "durationSec": 0.0,
+      "frame": 2627
+    },
+    {
+      "word": "network",
+      "offsetSec": 87.56,
+      "durationSec": 0.26,
+      "frame": 2627
+    },
+    {
+      "word": "computer",
+      "offsetSec": 87.82,
+      "durationSec": 0.48,
+      "frame": 2635
+    },
+    {
+      "word": "pitched",
+      "offsetSec": 88.3,
+      "durationSec": 0.32,
+      "frame": 2649
+    },
+    {
+      "word": "years",
+      "offsetSec": 88.62,
+      "durationSec": 0.36,
+      "frame": 2659
+    },
+    {
+      "word": "before",
+      "offsetSec": 88.98,
+      "durationSec": 0.38,
+      "frame": 2669
+    },
+    {
+      "word": "the",
+      "offsetSec": 89.36,
+      "durationSec": 0.12,
+      "frame": 2681
+    },
+    {
+      "word": "world",
+      "offsetSec": 89.48,
+      "durationSec": 0.2,
+      "frame": 2684
+    },
+    {
+      "word": "was",
+      "offsetSec": 89.68,
+      "durationSec": 0.16,
+      "frame": 2690
+    },
+    {
+      "word": "ready.",
+      "offsetSec": 89.84,
+      "durationSec": 0.28,
+      "frame": 2695
+    },
+    {
+      "word": "A",
+      "offsetSec": 90.62,
+      "durationSec": 0.12,
+      "frame": 2719
+    },
+    {
+      "word": "fortune",
+      "offsetSec": 90.74,
+      "durationSec": 0.28,
+      "frame": 2722
+    },
+    {
+      "word": "built",
+      "offsetSec": 91.02,
+      "durationSec": 0.22,
+      "frame": 2731
+    },
+    {
+      "word": "on",
+      "offsetSec": 91.24,
+      "durationSec": 0.24,
+      "frame": 2737
+    },
+    {
+      "word": "contracts",
+      "offsetSec": 91.48,
+      "durationSec": 0.48,
+      "frame": 2744
+    },
+    {
+      "word": "for",
+      "offsetSec": 91.96,
+      "durationSec": 0.28,
+      "frame": 2759
+    },
+    {
+      "word": "computers",
+      "offsetSec": 92.24,
+      "durationSec": 0.3,
+      "frame": 2767
+    },
+    {
+      "word": "that",
+      "offsetSec": 92.54,
+      "durationSec": 0.26,
+      "frame": 2776
+    },
+    {
+      "word": "didn't",
+      "offsetSec": 92.8,
+      "durationSec": 0.3,
+      "frame": 2784
+    },
+    {
+      "word": "exist",
+      "offsetSec": 93.1,
+      "durationSec": 0.28,
+      "frame": 2793
+    },
+    {
+      "word": "yet.",
+      "offsetSec": 93.38,
+      "durationSec": 0.3,
+      "frame": 2801
+    },
+    {
+      "word": "Larry",
+      "offsetSec": 94.6,
+      "durationSec": 0.06,
+      "frame": 2838
+    },
+    {
+      "word": "Ellison",
+      "offsetSec": 94.66,
+      "durationSec": 0.32,
+      "frame": 2840
+    },
+    {
+      "word": "has",
+      "offsetSec": 94.98,
+      "durationSec": 0.24,
+      "frame": 2849
+    },
+    {
+      "word": "always",
+      "offsetSec": 95.22,
+      "durationSec": 0.32,
+      "frame": 2857
+    },
+    {
+      "word": "been",
+      "offsetSec": 95.54,
+      "durationSec": 0.24,
+      "frame": 2866
+    },
+    {
+      "word": "more",
+      "offsetSec": 95.78,
+      "durationSec": 0.22,
+      "frame": 2873
+    },
+    {
+      "word": "seller",
+      "offsetSec": 96.0,
+      "durationSec": 0.3,
+      "frame": 2880
+    },
+    {
+      "word": "than",
+      "offsetSec": 96.3,
+      "durationSec": 0.36,
+      "frame": 2889
+    },
+    {
+      "word": "builder.",
+      "offsetSec": 96.66,
+      "durationSec": 0.24,
+      "frame": 2900
+    },
+    {
+      "word": "He",
+      "offsetSec": 97.36,
+      "durationSec": 0.14,
+      "frame": 2921
+    },
+    {
+      "word": "sells",
+      "offsetSec": 97.5,
+      "durationSec": 0.3,
+      "frame": 2925
+    },
+    {
+      "word": "the",
+      "offsetSec": 97.8,
+      "durationSec": 0.2,
+      "frame": 2934
+    },
+    {
+      "word": "future",
+      "offsetSec": 98.0,
+      "durationSec": 0.26,
+      "frame": 2940
+    },
+    {
+      "word": "first,",
+      "offsetSec": 98.26,
+      "durationSec": 0.38,
+      "frame": 2948
+    },
+    {
+      "word": "then",
+      "offsetSec": 98.86,
+      "durationSec": 0.16,
+      "frame": 2966
+    },
+    {
+      "word": "races",
+      "offsetSec": 99.02,
+      "durationSec": 0.32,
+      "frame": 2971
+    },
+    {
+      "word": "to",
+      "offsetSec": 99.34,
+      "durationSec": 0.26,
+      "frame": 2980
+    },
+    {
+      "word": "build",
+      "offsetSec": 99.6,
+      "durationSec": 0.14,
+      "frame": 2988
+    },
+    {
+      "word": "it",
+      "offsetSec": 99.74,
+      "durationSec": 0.16,
+      "frame": 2992
+    },
+    {
+      "word": "before",
+      "offsetSec": 99.9,
+      "durationSec": 0.24,
+      "frame": 2997
+    },
+    {
+      "word": "the",
+      "offsetSec": 100.14,
+      "durationSec": 0.12,
+      "frame": 3004
+    },
+    {
+      "word": "bill",
+      "offsetSec": 100.26,
+      "durationSec": 0.12,
+      "frame": 3008
+    },
+    {
+      "word": "arrives.",
+      "offsetSec": 100.38,
+      "durationSec": 0.32,
+      "frame": 3011
+    },
+    {
+      "word": "Twice,",
+      "offsetSec": 101.4,
+      "durationSec": 0.2,
+      "frame": 3042
+    },
+    {
+      "word": "the",
+      "offsetSec": 102.14,
+      "durationSec": 0.12,
+      "frame": 3064
+    },
+    {
+      "word": "bill",
+      "offsetSec": 102.26,
+      "durationSec": 0.12,
+      "frame": 3068
+    },
+    {
+      "word": "got",
+      "offsetSec": 102.38,
+      "durationSec": 0.16,
+      "frame": 3071
+    },
+    {
+      "word": "there",
+      "offsetSec": 102.54,
+      "durationSec": 0.16,
+      "frame": 3076
+    },
+    {
+      "word": "first.",
+      "offsetSec": 102.7,
+      "durationSec": 0.28,
+      "frame": 3081
+    },
+    {
+      "word": "This",
+      "offsetSec": 103.44,
+      "durationSec": 0.12,
+      "frame": 3103
+    },
+    {
+      "word": "time,",
+      "offsetSec": 103.56,
+      "durationSec": 0.24,
+      "frame": 3107
+    },
+    {
+      "word": "it's",
+      "offsetSec": 104.24,
+      "durationSec": 0.2,
+      "frame": 3127
+    },
+    {
+      "word": "already",
+      "offsetSec": 104.44,
+      "durationSec": 0.3,
+      "frame": 3133
+    },
+    {
+      "word": "on",
+      "offsetSec": 104.74,
+      "durationSec": 0.22,
+      "frame": 3142
+    },
+    {
+      "word": "its",
+      "offsetSec": 104.96,
+      "durationSec": 0.14,
+      "frame": 3149
+    },
+    {
+      "word": "way,",
+      "offsetSec": 105.1,
+      "durationSec": 0.24,
+      "frame": 3153
+    },
+    {
+      "word": "and",
+      "offsetSec": 105.34,
+      "durationSec": 0.58,
+      "frame": 3160
+    },
+    {
+      "word": "he's",
+      "offsetSec": 105.92,
+      "durationSec": 0.18,
+      "frame": 3178
+    },
+    {
+      "word": "eighty-two.",
+      "offsetSec": 106.1,
+      "durationSec": 0.28,
+      "frame": 3183
+    },
+    {
+      "word": "Somewhere",
+      "offsetSec": 107.26,
+      "durationSec": 0.32,
+      "frame": 3218
+    },
+    {
+      "word": "outside",
+      "offsetSec": 107.58,
+      "durationSec": 0.34,
+      "frame": 3227
+    },
+    {
+      "word": "Abilene,",
+      "offsetSec": 107.92,
+      "durationSec": 0.46,
+      "frame": 3238
+    },
+    {
+      "word": "Texas,",
+      "offsetSec": 108.44,
+      "durationSec": 0.28,
+      "frame": 3253
+    },
+    {
+      "word": "rows",
+      "offsetSec": 109.02,
+      "durationSec": 0.1,
+      "frame": 3271
+    },
+    {
+      "word": "of",
+      "offsetSec": 109.12,
+      "durationSec": 0.24,
+      "frame": 3274
+    },
+    {
+      "word": "giant",
+      "offsetSec": 109.36,
+      "durationSec": 0.3,
+      "frame": 3281
+    },
+    {
+      "word": "computer",
+      "offsetSec": 109.66,
+      "durationSec": 0.36,
+      "frame": 3290
+    },
+    {
+      "word": "halls",
+      "offsetSec": 110.02,
+      "durationSec": 0.3,
+      "frame": 3301
+    },
+    {
+      "word": "hum",
+      "offsetSec": 110.32,
+      "durationSec": 0.28,
+      "frame": 3310
+    },
+    {
+      "word": "under",
+      "offsetSec": 110.6,
+      "durationSec": 0.34,
+      "frame": 3318
+    },
+    {
+      "word": "the",
+      "offsetSec": 110.94,
+      "durationSec": 0.12,
+      "frame": 3328
+    },
+    {
+      "word": "West",
+      "offsetSec": 111.06,
+      "durationSec": 0.16,
+      "frame": 3332
+    },
+    {
+      "word": "Texas",
+      "offsetSec": 111.22,
+      "durationSec": 0.34,
+      "frame": 3337
+    },
+    {
+      "word": "sky.",
+      "offsetSec": 111.56,
+      "durationSec": 0.3,
+      "frame": 3347
+    },
+    {
+      "word": "Whether",
+      "offsetSec": 112.42,
+      "durationSec": 0.24,
+      "frame": 3373
+    },
+    {
+      "word": "they",
+      "offsetSec": 112.66,
+      "durationSec": 0.22,
+      "frame": 3380
+    },
+    {
+      "word": "turn",
+      "offsetSec": 112.88,
+      "durationSec": 0.2,
+      "frame": 3386
+    },
+    {
+      "word": "out",
+      "offsetSec": 113.08,
+      "durationSec": 0.2,
+      "frame": 3392
+    },
+    {
+      "word": "to",
+      "offsetSec": 113.28,
+      "durationSec": 0.12,
+      "frame": 3398
+    },
+    {
+      "word": "be",
+      "offsetSec": 113.4,
+      "durationSec": 0.16,
+      "frame": 3402
+    },
+    {
+      "word": "the",
+      "offsetSec": 113.56,
+      "durationSec": 0.18,
+      "frame": 3407
+    },
+    {
+      "word": "future",
+      "offsetSec": 113.74,
+      "durationSec": 0.24,
+      "frame": 3412
+    },
+    {
+      "word": "he",
+      "offsetSec": 113.98,
+      "durationSec": 0.24,
+      "frame": 3419
+    },
+    {
+      "word": "sold,",
+      "offsetSec": 114.22,
+      "durationSec": 0.3,
+      "frame": 3427
+    },
+    {
+      "word": "or",
+      "offsetSec": 114.52,
+      "durationSec": 0.58,
+      "frame": 3436
+    },
+    {
+      "word": "the",
+      "offsetSec": 115.1,
+      "durationSec": 0.18,
+      "frame": 3453
+    },
+    {
+      "word": "bill",
+      "offsetSec": 115.28,
+      "durationSec": 0.18,
+      "frame": 3458
+    },
+    {
+      "word": "for",
+      "offsetSec": 115.46,
+      "durationSec": 0.24,
+      "frame": 3464
+    },
+    {
+      "word": "it,",
+      "offsetSec": 115.7,
+      "durationSec": 0.2,
+      "frame": 3471
+    },
+    {
+      "word": "depends",
+      "offsetSec": 115.9,
+      "durationSec": 0.42,
+      "frame": 3477
+    },
+    {
+      "word": "on",
+      "offsetSec": 116.32,
+      "durationSec": 0.2,
+      "frame": 3490
+    },
+    {
+      "word": "one",
+      "offsetSec": 116.52,
+      "durationSec": 0.3,
+      "frame": 3496
+    },
+    {
+      "word": "thing:",
+      "offsetSec": 116.82,
+      "durationSec": 0.34,
+      "frame": 3505
+    },
+    {
+      "word": "whether",
+      "offsetSec": 117.22,
+      "durationSec": 0.48,
+      "frame": 3517
+    },
+    {
+      "word": "the",
+      "offsetSec": 117.7,
+      "durationSec": 0.18,
+      "frame": 3531
+    },
+    {
+      "word": "future",
+      "offsetSec": 117.88,
+      "durationSec": 0.28,
+      "frame": 3536
+    },
+    {
+      "word": "shows",
+      "offsetSec": 118.16,
+      "durationSec": 0.38,
+      "frame": 3545
+    },
+    {
+      "word": "up",
+      "offsetSec": 118.54,
+      "durationSec": 0.24,
+      "frame": 3556
+    },
+    {
+      "word": "on",
+      "offsetSec": 118.78,
+      "durationSec": 0.16,
+      "frame": 3563
+    },
+    {
+      "word": "time.",
+      "offsetSec": 118.94,
+      "durationSec": 0.24,
+      "frame": 3568
+    }
+  ],
+  "scenes": {
+    "start": 0,
+    "_totalFrames": 3632
+  }
+}
