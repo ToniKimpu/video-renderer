@@ -73,11 +73,11 @@ jobs:
             libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libpango-1.0-0 libcairo2 libasound2t64
       - run: npm ci
       - name: Render chunk ${{ matrix.i }} (frames ${{ matrix.a }}-${{ matrix.b }})
-        run: npx remotion render ${{ inputs.composition }} out/chunk_${{ matrix.i }}.mp4 --frames=${{ matrix.a }}-${{ matrix.b }}
+        run: npx remotion render ${{ inputs.composition }} out/chunk_${{ matrix.i }}.mkv --frames=${{ matrix.a }}-${{ matrix.b }} --codec=h264 --audio-codec=pcm-16
       - uses: actions/upload-artifact@v4
         with:
           name: chunk-${{ matrix.i }}
-          path: out/chunk_${{ matrix.i }}.mp4
+          path: out/chunk_${{ matrix.i }}.mkv
           if-no-files-found: error
           retention-days: 1
 
@@ -96,7 +96,9 @@ jobs:
           ls chunks | sort -t_ -k2 -n | sed 's/^/file chunks\//' > list.txt
           cat list.txt
           mkdir -p out
-          # Video is copied as-is; audio is re-encoded once so chunk seams don't click.
+          # Chunks are MKV with uncompressed PCM sound (exact length per chunk, no AAC padding), so joining
+          # them keeps sound and picture in sync; the sound is encoded to AAC once, here. (AAC chunks drifted
+          # ~0.04 s per join: 0.6 s late after 14 chunks.)
           ffmpeg -hide_banner -f concat -safe 0 -i list.txt -c:v copy -c:a aac -b:a 192k out/${{ inputs.slug }}.mp4
           ls -lh out
       - uses: actions/upload-artifact@v4
