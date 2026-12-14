@@ -1,0 +1,109 @@
+{
+ "version": 8,
+ "name": "Atlas Satellite",
+ "metadata": {
+  "atlasbrief:notes": "NASA Blue Marble (topography + bathymetry, July 2004, public domain) cut into local tiles by scripts/build_satellite_tiles.py, with faint country borders from Natural Earth (India point of view). No OSM data, no labels: names, fills and outlines come from the short's own overlay."
+ },
+ "sources": {
+  "bluemarble": {
+   "type": "raster",
+   "tiles": [
+    "{STATIC}basemap_soft/{z}/{x}/{y}.jpg"
+   ],
+   "tileSize": 512,
+   "minzoom": 0,
+   "maxzoom": 5,
+   "attribution": "Imagery: NASA Blue Marble"
+  },
+  "borders": {
+   "type": "geojson",
+   "data": "{STATIC}mapstyle/world_borders_ind.geojson"
+  }
+ },
+ "layers": [
+  {
+   "id": "background",
+   "type": "background",
+   "paint": {
+    "background-color": "#1E5469"
+   }
+  },
+  {
+   "id": "bluemarble",
+   "type": "raster",
+   "source": "bluemarble",
+   "paint": {
+    "raster-opacity": 1,
+    "raster-fade-duration": 0,
+    "raster-resampling": "linear"
+   }
+  },
+  {
+   "id": "borders_shadow",
+   "type": "line",
+   "source": "borders",
+   "layout": {
+    "line-join": "round",
+    "line-cap": "round"
+   },
+   "paint": {
+    "line-color": "#000000",
+    "line-opacity": 0.25,
+    "line-width": [
+     "interpolate",
+     [
+      "linear"
+     ],
+     [
+      "zoom"
+     ],
+     3,
+     2.2,
+     7,
+     3.6
+    ],
+    "line-blur": 2
+   }
+  },
+  {
+   "id": "borders",
+   "type": "line",
+   "source": "borders",
+   "layout": {
+    "line-join": "round",
+    "line-cap": "round"
+   },
+   "paint": {
+    "line-color": "#FFFFFF",
+    "line-opacity": [
+     "interpolate",
+     [
+      "linear"
+     ],
+     [
+      "zoom"
+     ],
+     2,
+     0.3,
+     5,
+     0.45,
+     8,
+     0.55
+    ],
+    "line-width": [
+     "interpolate",
+     [
+      "linear"
+     ],
+     [
+      "zoom"
+     ],
+     3,
+     0.9,
+     7,
+     1.6
+    ]
+   }
+  }
+ ]
+}
