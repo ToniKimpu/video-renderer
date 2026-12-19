@@ -1,0 +1,1158 @@
+{
+ "fps": 30,
+ "total": 23030,
+ "lines": [
+  {
+   "n": 1,
+   "sec": 0,
+   "speaker": "N",
+   "text": "၂၀၁၂ ခုနှစ်မှာ Facebook ဟာ လူသုံးများတဲ့ Social Media Platform တစ်ခု ဖြစ်နေပါပြီ။",
+   "file": "legacy/zuckerberg/voice/line_01_2a0032.mp3",
+   "from": 12,
+   "dur": 146
+  },
+  {
+   "n": 2,
+   "sec": 0,
+   "speaker": "N",
+   "text": "ဒါပေမဲ့ အဲဒီအချိန်မှာ Mark Zuckerberg ဟာ Facebook ကိုပဲ အာရုံစိုက်နေခဲ့တာ မဟုတ်ပါဘူး။",
+   "file": "legacy/zuckerberg/voice/line_02_ddf35b.mp3",
+   "from": 167,
+   "dur": 159
+  },
+  {
+   "n": 3,
+   "sec": 0,
+   "speaker": "N",
+   "text": "သူဟာ Facebook နဲ့ မတူတဲ့ လမ်းကြောင်းပေါ်မှာ အရှိန်အဟုန်နဲ့ ကြီးထွားလာနေတဲ့ ကုမ္ပဏီငယ်လေးတစ်ခုကို သတိထားမိခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_03_9f4fab.mp3",
+   "from": 335,
+   "dur": 192
+  },
+  {
+   "n": 4,
+   "sec": 0,
+   "speaker": "N",
+   "text": "အဲဒီကုမ္ပဏီကတော့ Instagram ပါ။",
+   "file": "legacy/zuckerberg/voice/line_04_4eddb0.mp3",
+   "from": 537,
+   "dur": 60
+  },
+  {
+   "n": 5,
+   "sec": 0,
+   "speaker": "N",
+   "text": "Facebook ဟာ Instagram ကို ဝယ်ယူဖို့ ဒေါ်လာ ၁ ဘီလီယံခန့် အသုံးပြုဖို့ ဆုံးဖြတ်ခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_05_1814e2.mp3",
+   "from": 606,
+   "dur": 167
+  },
+  {
+   "n": 6,
+   "sec": 0,
+   "speaker": "N",
+   "text": "နောက်ထပ် နှစ်နှစ်အကြာမှာတော့ Zuckerberg ဟာ WhatsApp ဆိုတဲ့ Messaging App တစ်ခုကို ဝယ်ယူဖို့ ဆုံးဖြတ်ခဲ့ပြန်ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_06_58e53b.mp3",
+   "from": 783,
+   "dur": 189
+  },
+  {
+   "n": 7,
+   "sec": 0,
+   "speaker": "N",
+   "text": "ဒီတစ်ကြိမ်မှာတော့ ဝယ်ယူမှုတန်ကြေးဟာ ဒေါ်လာ ၁၉ ဘီလီယံခန့်အထိ ရှိခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_07_9be7bf.mp3",
+   "from": 982,
+   "dur": 138
+  },
+  {
+   "n": 8,
+   "sec": 0,
+   "speaker": "N",
+   "text": "ဒါပေမဲ့ ဒီဇာတ်လမ်းမှာ စိတ်ဝင်စားစရာကောင်းတဲ့ အလှည့်အပြောင်းတစ်ခု ရှိနေပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_08_f3eda9.mp3",
+   "from": 1129,
+   "dur": 115
+  },
+  {
+   "n": 9,
+   "sec": 0,
+   "speaker": "N",
+   "text": "တကယ်တော့ WhatsApp ကို တည်ထောင်ခဲ့တဲ့ Jan Koum နဲ့ Brian Acton တို့ဟာ တစ်ချိန်က Facebook မှာ အလုပ်ဝင်ဖို့ လျှောက်ထားခဲ့ဖူးသူတွေပါ။",
+   "file": "legacy/zuckerberg/voice/line_09_693dee.mp3",
+   "from": 1253,
+   "dur": 218
+  },
+  {
+   "n": 10,
+   "sec": 0,
+   "speaker": "N",
+   "text": "Yahoo ကနေ ထွက်လာပြီးနောက် သူတို့နှစ်ယောက်ဟာ Facebook မှာ အလုပ်လျှောက်ခဲ့ကြပေမဲ့ လက်မခံခဲ့ကြပါဘူး။",
+   "file": "legacy/zuckerberg/voice/line_10_f438de.mp3",
+   "from": 1481,
+   "dur": 167
+  },
+  {
+   "n": 11,
+   "sec": 0,
+   "speaker": "N",
+   "text": "Brian Acton ကို ၂၀၀၉ ခုနှစ်မှာ Facebook က ငြင်းပယ်ခဲ့တာပါ။",
+   "file": "legacy/zuckerberg/voice/line_11_9d33c6.mp3",
+   "from": 1657,
+   "dur": 124
+  },
+  {
+   "n": 12,
+   "sec": 0,
+   "speaker": "N",
+   "text": "Facebook မှာ အလုပ်မရခဲ့ပေမဲ့ သူတို့ဟာ ကိုယ်ပိုင်လမ်းကို ဆက်လျှောက်ခဲ့ကြပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_12_0991bf.mp3",
+   "from": 1791,
+   "dur": 133
+  },
+  {
+   "n": 13,
+   "sec": 0,
+   "speaker": "N",
+   "text": "၂၀၀၉ ခုနှစ်မှာ Jan Koum က WhatsApp ဆိုတဲ့ Messaging App လေးကို စတင်ခဲ့ပြီး Brian Acton လည်း မကြာခင် ဝင်ပူးပေါင်းခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_13_5eb7ce.mp3",
+   "from": 1933,
+   "dur": 231
+  },
+  {
+   "n": 14,
+   "sec": 0,
+   "speaker": "N",
+   "text": "အံ့ဩစရာကောင်းတာက ငါးနှစ်လောက်အကြာမှာတော့ သူတို့ကို အလုပ်မခန့်ခဲ့တဲ့ Facebook ကပဲ သူတို့ရဲ့ ကုမ္ပဏီကို ဒေါ်လာ ၁၉ ဘီလီယံခန့်နဲ့ ဝယ်ယူဖို့ သဘောတူခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_14_0f1add.mp3",
+   "from": 2174,
+   "dur": 261
+  },
+  {
+   "n": 15,
+   "sec": 0,
+   "speaker": "N",
+   "text": "တစ်ချိန်က Facebook မှာ အလုပ်ဝင်ချင်ခဲ့တဲ့ လူနှစ်ယောက်ဟာ နောက်ဆုံးမှာတော့ Facebook ကိုယ်တိုင်က ဝယ်ယူရတဲ့ ကုမ္ပဏီတစ်ခုကို တည်ထောင်နိုင်ခဲ့တာပါ။",
+   "file": "legacy/zuckerberg/voice/line_15_bb8399.mp3",
+   "from": 2445,
+   "dur": 232
+  },
+  {
+   "n": 16,
+   "sec": 0,
+   "speaker": "N",
+   "text": "ဒါပေမဲ့ ဒီနေ့ခေတ်မှာ ပြန်ကြည့်လိုက်ရင် အဲဒီဆုံးဖြတ်ချက်တွေက ဘာကြောင့် အရေးကြီးခဲ့သလဲဆိုတာ ပိုပြီး နားလည်လာနိုင်ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_16_a0c49d.mp3",
+   "from": 2686,
+   "dur": 201
+  },
+  {
+   "n": 17,
+   "sec": 0,
+   "speaker": "N",
+   "text": "ဒါဆို Facebook ကို စတင်တည်ထောင်ခဲ့တဲ့ လူငယ်တစ်ယောက်ဟာ ဘယ်လိုလုပ်ပြီး ကမ္ဘာ့အကြီးဆုံး နည်းပညာအင်ပါယာတွေထဲက တစ်ခုကို တည်ဆောက်နိုင်ခဲ့တာလဲ။",
+   "file": "legacy/zuckerberg/voice/line_17_7d48ed.mp3",
+   "from": 2896,
+   "dur": 227
+  },
+  {
+   "n": 18,
+   "sec": 0,
+   "speaker": "N",
+   "text": "ပြီးတော့ သူ့ရဲ့ အကြီးမားဆုံး ဆုံးဖြတ်ချက်တွေက တကယ်ပဲ ဘယ်လောက်အထိ အမြော်အမြင်ရှိခဲ့တာလဲ။",
+   "file": "legacy/zuckerberg/voice/line_18_fcfdbf.mp3",
+   "from": 3132,
+   "dur": 154
+  },
+  {
+   "n": 19,
+   "sec": 0,
+   "speaker": "N",
+   "text": "ဒီဇာတ်လမ်းကို အစကနေ ပြန်ကြည့်ကြရအောင်ပါ။",
+   "file": "legacy/zuckerberg/voice/line_19_6b0ff0.mp3",
+   "from": 3296,
+   "dur": 86
+  },
+  {
+   "n": 20,
+   "sec": 1,
+   "speaker": "N",
+   "text": "၁၉၈၄ ခုနှစ်၊ အမေရိကန်နိုင်ငံမှာ Mark Zuckerberg ကို မွေးဖွားခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_20_3a27e7.mp3",
+   "from": 3406,
+   "dur": 146
+  },
+  {
+   "n": 21,
+   "sec": 1,
+   "speaker": "N",
+   "text": "ငယ်ငယ်ကတည်းက ကွန်ပျူတာနဲ့ Programming ပိုင်းကို စိတ်ဝင်စားခဲ့သူတစ်ယောက်ပါ။",
+   "file": "legacy/zuckerberg/voice/line_21_f31e3e.mp3",
+   "from": 3561,
+   "dur": 124
+  },
+  {
+   "n": 22,
+   "sec": 1,
+   "speaker": "N",
+   "text": "အထူးသဖြင့် သူဟာ ကွန်ပျူတာကို အသုံးပြုပြီး လူတွေအသုံးဝင်မယ့် Software တွေ ဖန်တီးရတာကို နှစ်သက်ခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_22_837ee3.mp3",
+   "from": 3694,
+   "dur": 171
+  },
+  {
+   "n": 23,
+   "sec": 1,
+   "speaker": "N",
+   "text": "နောက်ပိုင်းမှာ Harvard တက္ကသိုလ်ကို တက်ရောက်ခဲ့ပြီး Computer Science ကို လေ့လာခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_23_f58595.mp3",
+   "from": 3874,
+   "dur": 137
+  },
+  {
+   "n": 24,
+   "sec": 1,
+   "speaker": "N",
+   "text": "၂၀၀၃ ခုနှစ်မှာ Facemash ဆိုတဲ့ Website တစ်ခုကို ဖန်တီးခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_24_677754.mp3",
+   "from": 4021,
+   "dur": 125
+  },
+  {
+   "n": 25,
+   "sec": 1,
+   "speaker": "N",
+   "text": "ဒီ Website မှာ Harvard ကျောင်းသားတွေရဲ့ ဓာတ်ပုံတွေကို ယှဉ်ပြပြီး ဘယ်သူက ပိုကြည့်ကောင်းသလဲဆိုတာ ရွေးချယ်နိုင်ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_25_92da59.mp3",
+   "from": 4155,
+   "dur": 185
+  },
+  {
+   "n": 26,
+   "sec": 1,
+   "speaker": "N",
+   "text": "ဒီ Website ဟာ လူသိများလာခဲ့ပေမဲ့ ကျောင်းသားတွေရဲ့ ဓာတ်ပုံတွေကို ခွင့်ပြုချက်မရှိဘဲ အသုံးပြုခဲ့တာကြောင့် ပြဿနာတွေလည်း ဖြစ်ပေါ်ခဲ့ပါသေးတယ်။",
+   "file": "legacy/zuckerberg/voice/line_26_5f5c2f.mp3",
+   "from": 4349,
+   "dur": 223
+  },
+  {
+   "n": 27,
+   "sec": 1,
+   "speaker": "N",
+   "text": "ဒါပေမဲ့ ဒီအတွေ့အကြုံကနေ လူတွေ အချင်းချင်း အွန်လိုင်းပေါ်မှာ ချိတ်ဆက်နိုင်တဲ့ Platform တစ်ခုရဲ့ အလားအလာကို သူ မြင်လာခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_27_dc71c4.mp3",
+   "from": 4582,
+   "dur": 197
+  },
+  {
+   "n": 28,
+   "sec": 1,
+   "speaker": "N",
+   "text": "၂၀၀၄ ခုနှစ်၊ ဖေဖော်ဝါရီလမှာတော့ TheFacebook ဆိုတဲ့ Website ကို စတင်မိတ်ဆက်ခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_28_7b21f2.mp3",
+   "from": 4788,
+   "dur": 154
+  },
+  {
+   "n": 29,
+   "sec": 1,
+   "speaker": "N",
+   "text": "အစပိုင်းမှာ Harvard ကျောင်းသားတွေအတွက်ပဲ အသုံးပြုနိုင်ခဲ့ပေမဲ့ မကြာခင်မှာ တခြားတက္ကသိုလ်တွေဆီကိုပါ တိုးချဲ့နိုင်ခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_29_40965f.mp3",
+   "from": 4951,
+   "dur": 193
+  },
+  {
+   "n": 30,
+   "sec": 1,
+   "speaker": "N",
+   "text": "အဲဒီအချိန်မှာပဲ သူနဲ့အတူ Facebook ကို စတင်တည်ထောင်ခဲ့တဲ့ Eduardo Saverin နဲ့ ဆက်ဆံရေးဟာလည်း ပြဿနာတွေ ဖြစ်လာခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_30_b1c4b2.mp3",
+   "from": 5153,
+   "dur": 215
+  },
+  {
+   "n": 31,
+   "sec": 1,
+   "speaker": "N",
+   "text": "ကုမ္ပဏီရဲ့ ပိုင်ဆိုင်မှုနဲ့ ရှယ်ယာကိစ္စတွေကြောင့် နှစ်ဦးကြား အငြင်းပွားမှုတွေ ဖြစ်ပေါ်ခဲ့ပြီး နောက်ဆုံးမှာ တရားရေးအရ ဖြေရှင်းခဲ့ရပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_31_5b256f.mp3",
+   "from": 5377,
+   "dur": 197
+  },
+  {
+   "n": 32,
+   "sec": 1,
+   "speaker": "N",
+   "text": "Facebook ရဲ့ အစောပိုင်းအောင်မြင်မှုနောက်ကွယ်မှာ ဒီလို မိတ်ဆွေဟောင်းတွေအကြား ပဋိပက္ခတွေလည်း ရှိနေခဲ့တာပါ။",
+   "file": "legacy/zuckerberg/voice/line_32_29e091.mp3",
+   "from": 5584,
+   "dur": 163
+  },
+  {
+   "n": 33,
+   "sec": 1,
+   "speaker": "N",
+   "text": "ဒါပေမဲ့ Zuckerberg ရဲ့ ရည်မှန်းချက်ကတော့ ဒီနေရာမှာ ရပ်တန့်မသွားခဲ့ပါဘူး။",
+   "file": "legacy/zuckerberg/voice/line_33_8d4922.mp3",
+   "from": 5756,
+   "dur": 129
+  },
+  {
+   "n": 34,
+   "sec": 1,
+   "speaker": "N",
+   "text": "သူဟာ Facebook ကို တက္ကသိုလ်ကျောင်းသားတွေအတွက် Website တစ်ခုအဖြစ်သာ မမြင်ခဲ့ပါဘူး။",
+   "file": "legacy/zuckerberg/voice/line_34_fa80ea.mp3",
+   "from": 5895,
+   "dur": 137
+  },
+  {
+   "n": 35,
+   "sec": 1,
+   "speaker": "N",
+   "text": "ကမ္ဘာတစ်ဝန်းက လူတွေအားလုံး ချိတ်ဆက်နိုင်မယ့် Platform တစ်ခုအဖြစ် တည်ဆောက်ဖို့ ကြိုးစားနေခဲ့တာပါ။",
+   "file": "legacy/zuckerberg/voice/line_35_7f4f17.mp3",
+   "from": 6041,
+   "dur": 155
+  },
+  {
+   "n": 36,
+   "sec": 2,
+   "speaker": "N",
+   "text": "၂၀၁၂ ခုနှစ်ကို ရောက်လာတဲ့အခါ Facebook ဟာ ကမ္ဘာတစ်ဝန်းမှာ လူသုံးများလာခဲ့ပါပြီ။",
+   "file": "legacy/zuckerberg/voice/line_36_82b678.mp3",
+   "from": 6220,
+   "dur": 155
+  },
+  {
+   "n": 37,
+   "sec": 2,
+   "speaker": "N",
+   "text": "ဒါပေမဲ့ အဲဒီအချိန်မှာ လူတွေရဲ့ Internet အသုံးပြုပုံကလည်း ပြောင်းလဲလာနေပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_37_cf9cff.mp3",
+   "from": 6384,
+   "dur": 129
+  },
+  {
+   "n": 38,
+   "sec": 2,
+   "speaker": "N",
+   "text": "ကွန်ပျူတာပေါ်မှာ Website တွေ အသုံးပြုတာထက် ဖုန်းပေါ်က App တွေကို ပိုမိုအသုံးပြုလာကြတဲ့ အချိန်ပါ။",
+   "file": "legacy/zuckerberg/voice/line_38_75a756.mp3",
+   "from": 6522,
+   "dur": 154
+  },
+  {
+   "n": 39,
+   "sec": 2,
+   "speaker": "N",
+   "text": "အဲဒီလို အခြေအနေမှာ Instagram ဆိုတဲ့ Photo Sharing App တစ်ခု ပေါ်ပေါက်လာခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_39_14c69e.mp3",
+   "from": 6686,
+   "dur": 133
+  },
+  {
+   "n": 40,
+   "sec": 2,
+   "speaker": "N",
+   "text": "Instagram ကို Kevin Systrom နဲ့ Mike Krieger တို့က ၂၀၁၀ ခုနှစ်မှာ စတင်တည်ထောင်ခဲ့တာပါ။",
+   "file": "legacy/zuckerberg/voice/line_40_a62f4b.mp3",
+   "from": 6829,
+   "dur": 167
+  },
+  {
+   "n": 41,
+   "sec": 2,
+   "speaker": "N",
+   "text": "သူ့ရဲ့ ထူးခြားချက်က ရိုးရှင်းပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_41_37191a.mp3",
+   "from": 7005,
+   "dur": 73
+  },
+  {
+   "n": 42,
+   "sec": 2,
+   "speaker": "N",
+   "text": "ဓာတ်ပုံရိုက်မယ်။",
+   "file": "legacy/zuckerberg/voice/line_42_26c200.mp3",
+   "from": 7088,
+   "dur": 39
+  },
+  {
+   "n": 43,
+   "sec": 2,
+   "speaker": "N",
+   "text": "Filter တွေ ထည့်မယ်။",
+   "file": "legacy/zuckerberg/voice/line_43_ae0a4e.mp3",
+   "from": 7136,
+   "dur": 43
+  },
+  {
+   "n": 44,
+   "sec": 2,
+   "speaker": "N",
+   "text": "ပြီးရင် တခြားသူတွေနဲ့ မျှဝေမယ်။",
+   "file": "legacy/zuckerberg/voice/line_44_e975b3.mp3",
+   "from": 7189,
+   "dur": 73
+  },
+  {
+   "n": 45,
+   "sec": 2,
+   "speaker": "N",
+   "text": "ဒီလို ရိုးရှင်းတဲ့ အသုံးပြုပုံကြောင့် Instagram ဟာ အချိန်တိုအတွင်း လူကြိုက်များလာခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_45_a4391a.mp3",
+   "from": 7271,
+   "dur": 138
+  },
+  {
+   "n": 46,
+   "sec": 2,
+   "speaker": "N",
+   "text": "Facebook အနေနဲ့လည်း ဓာတ်ပုံမျှဝေတဲ့ Feature တွေ ရှိပြီးသားပါ။",
+   "file": "legacy/zuckerberg/voice/line_46_84b2ec.mp3",
+   "from": 7418,
+   "dur": 107
+  },
+  {
+   "n": 47,
+   "sec": 2,
+   "speaker": "N",
+   "text": "ဒါပေမဲ့ Instagram ကတော့ ဖုန်းပေါ်မှာ ဓာတ်ပုံတွေ မျှဝေဖို့ အထူးအာရုံစိုက်ထားတဲ့ Platform တစ်ခု ဖြစ်နေပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_47_a1fb5d.mp3",
+   "from": 7534,
+   "dur": 192
+  },
+  {
+   "n": 48,
+   "sec": 2,
+   "speaker": "N",
+   "text": "ဒီအချိန်မှာ Zuckerberg ဟာ ဆုံးဖြတ်ချက်တစ်ခု ချခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_48_214fe8.mp3",
+   "from": 7736,
+   "dur": 103
+  },
+  {
+   "n": 49,
+   "sec": 2,
+   "speaker": "N",
+   "text": "Instagram ကို ကိုယ်တိုင် ယှဉ်ပြိုင်ပြီး အနိုင်ယူဖို့ ကြိုးစားမယ့်အစား ကုမ္ပဏီတစ်ခုလုံးကို ဝယ်ယူဖို့ ဆုံးဖြတ်ခဲ့တာပါ။",
+   "file": "legacy/zuckerberg/voice/line_49_718fd4.mp3",
+   "from": 7848,
+   "dur": 176
+  },
+  {
+   "n": 50,
+   "sec": 2,
+   "speaker": "N",
+   "text": "၂၀၁၂ ခုနှစ်၊ ဧပြီလမှာ Facebook ဟာ Instagram ကို ဒေါ်လာ ၁ ဘီလီယံခန့်နဲ့ ဝယ်ယူဖို့ သဘောတူညီခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_50_f5b495.mp3",
+   "from": 8034,
+   "dur": 189
+  },
+  {
+   "n": 51,
+   "sec": 2,
+   "speaker": "N",
+   "text": "အဲဒီအချိန်က Instagram မှာ ဝန်ထမ်းအနည်းငယ်ပဲ ရှိသေးပြီး Facebook နဲ့ နှိုင်းယှဉ်ရင် အလွန်သေးငယ်တဲ့ ကုမ္ပဏီတစ်ခုပါ။",
+   "file": "legacy/zuckerberg/voice/line_51_8bb9e7.mp3",
+   "from": 8232,
+   "dur": 180
+  },
+  {
+   "n": 52,
+   "sec": 2,
+   "speaker": "N",
+   "text": "ဒါကြောင့် လူအများအတွက် ဒီဝယ်ယူမှုဟာ ဈေးအလွန်ကြီးတယ်လို့ ထင်မြင်ခဲ့ကြပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_52_5bfe4c.mp3",
+   "from": 8422,
+   "dur": 128
+  },
+  {
+   "n": 53,
+   "sec": 2,
+   "speaker": "N",
+   "text": "ဒါပေမဲ့ Zuckerberg ကတော့ Instagram ကို Facebook ထဲမှာ ပေါင်းထည့်ပြီး ပျောက်ကွယ်သွားစေဖို့ မရည်ရွယ်ခဲ့ပါဘူး။",
+   "file": "legacy/zuckerberg/voice/line_53_d70a8e.mp3",
+   "from": 8559,
+   "dur": 189
+  },
+  {
+   "n": 54,
+   "sec": 2,
+   "speaker": "N",
+   "text": "Instagram ရဲ့ ကိုယ်ပိုင် Brand နဲ့ အသုံးပြုပုံကို ဆက်လက်ထိန်းသိမ်းပြီး သီးခြား Platform တစ်ခုအဖြစ် ကြီးထွားလာစေဖို့ ရည်ရွယ်ခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_54_266b55.mp3",
+   "from": 8757,
+   "dur": 197
+  },
+  {
+   "n": 55,
+   "sec": 2,
+   "speaker": "N",
+   "text": "ဒီဆုံးဖြတ်ချက်က အရေးကြီးပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_55_abbbdf.mp3",
+   "from": 8964,
+   "dur": 56
+  },
+  {
+   "n": 56,
+   "sec": 2,
+   "speaker": "N",
+   "text": "ဘာကြောင့်လဲဆိုတော့ Facebook နဲ့ Instagram ဟာ တူညီတဲ့ အရာကိုပဲ လုပ်ဆောင်နေတဲ့ Platform တွေ မဟုတ်ပါဘူး။",
+   "file": "legacy/zuckerberg/voice/line_56_caa415.mp3",
+   "from": 9030,
+   "dur": 163
+  },
+  {
+   "n": 57,
+   "sec": 2,
+   "speaker": "N",
+   "text": "Facebook က လူတွေရဲ့ မိတ်ဆွေ၊ မိသားစုနဲ့ ချိတ်ဆက်ဖို့ အဓိကထားခဲ့သလို Instagram ကတော့ ဓာတ်ပုံတွေ၊ ဗီဒီယိုတွေနဲ့ Visual Content တွေကို မျှဝေဖို့ ပိုပြီး အာရုံစိုက်ထားပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_57_d00426.mp3",
+   "from": 9201,
+   "dur": 295
+  },
+  {
+   "n": 58,
+   "sec": 2,
+   "speaker": "N",
+   "text": "နောက်ပိုင်းမှာ Instagram ဟာ ကမ္ဘာ့အကြီးဆုံး Social Media Platform တွေထဲက တစ်ခု ဖြစ်လာခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_58_459fe0.mp3",
+   "from": 9506,
+   "dur": 162
+  },
+  {
+   "n": 59,
+   "sec": 2,
+   "speaker": "N",
+   "text": "အဲဒီအတွက် Zuckerberg ရဲ့ ဆုံးဖြတ်ချက်ကို နောက်ကြောင်းပြန်ကြည့်တဲ့အခါ အလွန်စိတ်ဝင်စားစရာကောင်းနေပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_59_c787ae.mp3",
+   "from": 9678,
+   "dur": 180
+  },
+  {
+   "n": 60,
+   "sec": 2,
+   "speaker": "N",
+   "text": "ဒါပေမဲ့ သူ့ရဲ့ နောက်ထပ် ဝယ်ယူမှုကတော့ Instagram ထက်တောင် ပိုပြီး အံ့အားသင့်စရာကောင်းခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_60_8e0726.mp3",
+   "from": 9868,
+   "dur": 146
+  },
+  {
+   "n": 61,
+   "sec": 3,
+   "speaker": "N",
+   "text": "၂၀၁၄ ခုနှစ်ကို ရောက်လာတဲ့အခါ Smartphone အသုံးပြုသူတွေ အလျင်အမြန် တိုးပွားလာနေပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_61_f476aa.mp3",
+   "from": 10038,
+   "dur": 172
+  },
+  {
+   "n": 62,
+   "sec": 3,
+   "speaker": "N",
+   "text": "အရင်တုန်းက လူတွေဟာ ဖုန်းနဲ့ စာတိုပို့ဖို့ SMS ကို အဓိက အသုံးပြုခဲ့ကြပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_62_964f3b.mp3",
+   "from": 10219,
+   "dur": 137
+  },
+  {
+   "n": 63,
+   "sec": 3,
+   "speaker": "N",
+   "text": "ဒါပေမဲ့ Internet က ပိုမိုလွယ်ကူလာတာနဲ့အမျှ WhatsApp လို Messaging App တွေဟာ လူကြိုက်များလာခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_63_acb96a.mp3",
+   "from": 10366,
+   "dur": 176
+  },
+  {
+   "n": 64,
+   "sec": 3,
+   "speaker": "N",
+   "text": "WhatsApp ကို Jan Koum နဲ့ Brian Acton တို့က ၂၀၀၉ ခုနှစ်မှာ တည်ထောင်ခဲ့တာပါ။",
+   "file": "legacy/zuckerberg/voice/line_64_3df4d3.mp3",
+   "from": 10551,
+   "dur": 137
+  },
+  {
+   "n": 65,
+   "sec": 3,
+   "speaker": "N",
+   "text": "သူတို့ရဲ့ ရည်ရွယ်ချက်က ရိုးရှင်းပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_65_0105f5.mp3",
+   "from": 10698,
+   "dur": 73
+  },
+  {
+   "n": 66,
+   "sec": 3,
+   "speaker": "N",
+   "text": "နိုင်ငံခြားကိုပဲဖြစ်ဖြစ်၊ အဝေးမှာရှိတဲ့ မိတ်ဆွေတွေကိုပဲဖြစ်ဖြစ် Internet ကနေတစ်ဆင့် လွယ်လွယ်ကူကူ စာပို့နိုင်ဖို့ပါ။",
+   "file": "legacy/zuckerberg/voice/line_66_d067fb.mp3",
+   "from": 10780,
+   "dur": 185
+  },
+  {
+   "n": 67,
+   "sec": 3,
+   "speaker": "N",
+   "text": "အဲဒီအချိန်မှာ WhatsApp ဟာ ကမ္ဘာတစ်ဝန်းက လူသန်းပေါင်းများစွာ အသုံးပြုနေတဲ့ Messaging Platform တစ်ခု ဖြစ်လာခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_67_6aefae.mp3",
+   "from": 10974,
+   "dur": 193
+  },
+  {
+   "n": 68,
+   "sec": 3,
+   "speaker": "N",
+   "text": "၂၀၁၄ ခုနှစ်၊ ဖေဖော်ဝါရီလမှာ Facebook က WhatsApp ကို ဝယ်ယူဖို့ သဘောတူညီခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_68_5d39e9.mp3",
+   "from": 11177,
+   "dur": 171
+  },
+  {
+   "n": 69,
+   "sec": 3,
+   "speaker": "N",
+   "text": "ဒီတစ်ကြိမ်မှာတော့ ဝယ်ယူမှုတန်ကြေးဟာ ဒေါ်လာ ၁၉ ဘီလီယံခန့်အထိ ရှိခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_69_d1e1f7.mp3",
+   "from": 11358,
+   "dur": 137
+  },
+  {
+   "n": 70,
+   "sec": 3,
+   "speaker": "N",
+   "text": "အဲဒီထဲမှာ ငွေသား၊ Facebook ရှယ်ယာတွေနဲ့ ဝန်ထမ်းတွေအတွက် ပေးအပ်မယ့် ရှယ်ယာဆိုင်ရာ ဆုကြေးတွေ ပါဝင်ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_70_28928c.mp3",
+   "from": 11504,
+   "dur": 180
+  },
+  {
+   "n": 71,
+   "sec": 3,
+   "speaker": "N",
+   "text": "အဲဒီအချိန်မှာ WhatsApp ဟာ လစဉ်အသုံးပြုသူ ၄၅၀ သန်းကျော် ရှိနေပြီး တစ်နေ့ကို အသုံးပြုသူအသစ် တစ်သန်းကျော် တိုးပွားနေခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_71_ef4d1d.mp3",
+   "from": 11694,
+   "dur": 236
+  },
+  {
+   "n": 72,
+   "sec": 3,
+   "speaker": "N",
+   "text": "ဒီလောက်တောင် ဈေးကြီးတဲ့ Messaging App တစ်ခုကို Facebook က ဘာကြောင့် ဝယ်ယူခဲ့တာလဲ။",
+   "file": "legacy/zuckerberg/voice/line_72_c32b89.mp3",
+   "from": 11939,
+   "dur": 129
+  },
+  {
+   "n": 73,
+   "sec": 3,
+   "speaker": "N",
+   "text": "ဒီနေရာမှာ Zuckerberg ရဲ့ ရေရှည်စဉ်းစားပုံကို မြင်နိုင်ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_73_c62273.mp3",
+   "from": 12077,
+   "dur": 112
+  },
+  {
+   "n": 74,
+   "sec": 3,
+   "speaker": "N",
+   "text": "Facebook မှာ Messenger ရှိပြီးသားပါ။",
+   "file": "legacy/zuckerberg/voice/line_74_c1b146.mp3",
+   "from": 12199,
+   "dur": 65
+  },
+  {
+   "n": 75,
+   "sec": 3,
+   "speaker": "N",
+   "text": "ဒါပေမဲ့ လူတိုင်းဟာ Facebook ကို အသုံးပြုချင်ကြတာ မဟုတ်ပါဘူး။",
+   "file": "legacy/zuckerberg/voice/line_75_6536dd.mp3",
+   "from": 12273,
+   "dur": 120
+  },
+  {
+   "n": 76,
+   "sec": 3,
+   "speaker": "N",
+   "text": "တချို့ကတော့ Social Media မှာ Post တွေ တင်တာထက် သူတို့ရဲ့ မိတ်ဆွေတွေကို စာပို့ဖို့ပဲ စိတ်ဝင်စားကြပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_76_f11ff1.mp3",
+   "from": 12402,
+   "dur": 175
+  },
+  {
+   "n": 77,
+   "sec": 3,
+   "speaker": "N",
+   "text": "WhatsApp က အဲဒီလို လူတွေအတွက် အလွန်အရေးပါတဲ့ Platform ဖြစ်လာခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_77_e2d11f.mp3",
+   "from": 12586,
+   "dur": 116
+  },
+  {
+   "n": 78,
+   "sec": 3,
+   "speaker": "N",
+   "text": "တကယ်လို့ WhatsApp ဟာ Facebook ရဲ့ ပြိုင်ဘက်အဖြစ် ဆက်လက်ကြီးထွားလာခဲ့မယ်ဆိုရင် Facebook အတွက် အနာဂတ်မှာ ကြီးမားတဲ့ ယှဉ်ပြိုင်မှုတစ်ခု ဖြစ်လာနိုင်ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_78_904815.mp3",
+   "from": 12712,
+   "dur": 228
+  },
+  {
+   "n": 79,
+   "sec": 3,
+   "speaker": "N",
+   "text": "ဒါ့အပြင် Messaging Platform တစ်ခုကနေတစ်ဆင့် လူတွေရဲ့ နေ့စဉ်ဆက်သွယ်ရေးကို ပိုမိုကျယ်ပြန့်စွာ လွှမ်းမိုးနိုင်တဲ့ အလားအလာလည်း ရှိနေပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_79_39848d.mp3",
+   "from": 12949,
+   "dur": 197
+  },
+  {
+   "n": 80,
+   "sec": 3,
+   "speaker": "N",
+   "text": "ဒီလို အလားအလာတွေကြောင့် WhatsApp ကို ဝယ်ယူခဲ့တဲ့ ဆုံးဖြတ်ချက်ဟာ စီးပွားရေးအရ အရေးကြီးတဲ့ ရင်းနှီးမြှုပ်နှံမှုတစ်ခု ဖြစ်လာခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_80_d0726e.mp3",
+   "from": 13156,
+   "dur": 206
+  },
+  {
+   "n": 81,
+   "sec": 3,
+   "speaker": "N",
+   "text": "ဒီနေ့ခေတ်မှာ WhatsApp ဟာ ကမ္ဘာတစ်ဝန်းက လူတွေရဲ့ နေ့စဉ်ဆက်သွယ်ရေးမှာ အရေးပါတဲ့ Platform တစ်ခု ဖြစ်နေပါပြီ။",
+   "file": "legacy/zuckerberg/voice/line_81_489fb0.mp3",
+   "from": 13371,
+   "dur": 184
+  },
+  {
+   "n": 82,
+   "sec": 3,
+   "speaker": "N",
+   "text": "တစ်ချိန်တည်းမှာပဲ Instagram နဲ့ WhatsApp နှစ်ခုစလုံးဟာ Facebook ကနေ သီးခြား Brand တွေအဖြစ် ဆက်လက်လည်ပတ်နေခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_82_5dac3e.mp3",
+   "from": 13564,
+   "dur": 193
+  },
+  {
+   "n": 83,
+   "sec": 3,
+   "speaker": "N",
+   "text": "ဒီဝယ်ယူမှုနှစ်ခုကို ကြည့်လိုက်ရင် Zuckerberg ဟာ Facebook တစ်ခုတည်းကို ကြီးထွားအောင် လုပ်ဆောင်ခဲ့တာ မဟုတ်ဘဲ လူတွေရဲ့ အွန်လိုင်းအသုံးပြုပုံ မတူညီတဲ့ နေရာတွေကိုပါ လွှမ်းခြုံနိုင်အောင် ကြိုးစားခဲ့တာကို တွေ့ရပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_83_fce590.mp3",
+   "from": 13766,
+   "dur": 300
+  },
+  {
+   "n": 84,
+   "sec": 4,
+   "speaker": "N",
+   "text": "ဒါပေမဲ့ ဒီဝယ်ယူမှုတွေကို လူတိုင်းက အကောင်းမြင်ခဲ့ကြတာတော့ မဟုတ်ပါဘူး။",
+   "file": "legacy/zuckerberg/voice/line_84_23d6da.mp3",
+   "from": 14090,
+   "dur": 120
+  },
+  {
+   "n": 85,
+   "sec": 4,
+   "speaker": "N",
+   "text": "အချိန်ကြာလာတာနဲ့အမျှ Facebook ရဲ့ အင်အားဟာ အလွန်ကြီးမားလာခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_85_a8f20f.mp3",
+   "from": 14220,
+   "dur": 142
+  },
+  {
+   "n": 86,
+   "sec": 4,
+   "speaker": "N",
+   "text": "Facebook၊ Instagram နဲ့ WhatsApp ဆိုတဲ့ Platform သုံးခုလုံးကို ကုမ္ပဏီတစ်ခုတည်းက ပိုင်ဆိုင်ထားတာကြောင့် ဈေးကွက်ယှဉ်ပြိုင်မှုအပေါ် မေးခွန်းတွေ ပေါ်ပေါက်လာခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_86_fb531c.mp3",
+   "from": 14371,
+   "dur": 245
+  },
+  {
+   "n": 87,
+   "sec": 4,
+   "speaker": "N",
+   "text": "အမေရိကန် Federal Trade Commission လို့ခေါ်တဲ့ FTC ကလည်း Facebook ရဲ့ Instagram နဲ့ WhatsApp ဝယ်ယူမှုတွေဟာ ပြိုင်ဘက်တွေကို ဖယ်ရှားပြီး Social Networking ဈေးကွက်မှာ လက်ဝါးကြီးအုပ်ထားဖို့ ကြိုးစားခဲ့တာလားဆိုတဲ့ စွပ်စွဲချက်နဲ့ တရားစွဲဆိုခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_87_5f6a72.mp3",
+   "from": 14625,
+   "dur": 373
+  },
+  {
+   "n": 88,
+   "sec": 4,
+   "speaker": "N",
+   "text": "Facebook ဘက်ကတော့ ဒီဝယ်ယူမှုတွေဟာ စားသုံးသူတွေအတွက် ပိုမိုကောင်းမွန်တဲ့ ဝန်ဆောင်မှုတွေ ပေးနိုင်ဖို့နဲ့ လုပ်ငန်းတွေကို တိုးချဲ့ဖို့ ရည်ရွယ်ခဲ့တာလို့ ကာကွယ်ပြောဆိုခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_88_ee96ed.mp3",
+   "from": 15007,
+   "dur": 262
+  },
+  {
+   "n": 89,
+   "sec": 4,
+   "speaker": "N",
+   "text": "၂၀၂၅ ခုနှစ်မှာတော့ တရားရုံးက Meta ဘက်က အနိုင်ပေးခဲ့ပြီး Instagram နဲ့ WhatsApp ကို ခွဲထုတ်စရာ မလိုတော့ပါဘူး။",
+   "file": "legacy/zuckerberg/voice/line_89_d7b019.mp3",
+   "from": 15278,
+   "dur": 180
+  },
+  {
+   "n": 90,
+   "sec": 4,
+   "speaker": "N",
+   "text": "ဒီနေရာမှာ စိတ်ဝင်စားစရာကောင်းတဲ့အချက်တစ်ခု ရှိပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_90_dc834d.mp3",
+   "from": 15468,
+   "dur": 90
+  },
+  {
+   "n": 91,
+   "sec": 4,
+   "speaker": "N",
+   "text": "လုပ်ငန်းရှင်တစ်ယောက်အနေနဲ့ အနာဂတ်မှာ ပြိုင်ဘက်ဖြစ်လာနိုင်တဲ့ ကုမ္ပဏီတစ်ခုကို ကြိုတင်ဝယ်ယူတာဟာ စီးပွားရေးအရ အမြော်အမြင်ရှိတဲ့ ဆုံးဖြတ်ချက်လား။",
+   "file": "legacy/zuckerberg/voice/line_91_e345f8.mp3",
+   "from": 15567,
+   "dur": 219
+  },
+  {
+   "n": 92,
+   "sec": 4,
+   "speaker": "N",
+   "text": "ဒါမှမဟုတ် အဲဒီလို ဝယ်ယူမှုတွေက ဈေးကွက်ထဲမှာ ပြိုင်ဆိုင်မှုကို လျော့နည်းစေသလား။",
+   "file": "legacy/zuckerberg/voice/line_92_b8615b.mp3",
+   "from": 15795,
+   "dur": 133
+  },
+  {
+   "n": 93,
+   "sec": 4,
+   "speaker": "N",
+   "text": "ဒီမေးခွန်းကတော့ ယနေ့အချိန်အထိ နည်းပညာလောကမှာ ဆွေးနွေးနေကြဆဲ ဖြစ်ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_93_c3898c.mp3",
+   "from": 15937,
+   "dur": 133
+  },
+  {
+   "n": 94,
+   "sec": 5,
+   "speaker": "N",
+   "text": "Facebook ရဲ့ အောင်မြင်မှုတွေကြားမှာ Zuckerberg ဟာ ပြင်းထန်တဲ့ ဝေဖန်မှုတွေနဲ့လည်း ရင်ဆိုင်ခဲ့ရပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_94_56e0ed.mp3",
+   "from": 16094,
+   "dur": 167
+  },
+  {
+   "n": 95,
+   "sec": 5,
+   "speaker": "N",
+   "text": "အထူးသဖြင့် ၂၀၁၈ ခုနှစ်မှာ Cambridge Analytica ဆိုတဲ့ နိုင်ငံရေးအချက်အလက်ဆိုင်ရာ ကုမ္ပဏီတစ်ခုနဲ့ ပတ်သက်တဲ့ အရှုပ်တော်ပုံကြီး ပေါ်ပေါက်လာခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_95_ae3991.mp3",
+   "from": 16271,
+   "dur": 249
+  },
+  {
+   "n": 96,
+   "sec": 5,
+   "speaker": "N",
+   "text": "Facebook အသုံးပြုသူ သန်းပေါင်းများစွာရဲ့ ကိုယ်ရေးအချက်အလက်တွေကို ခွင့်ပြုချက်မရှိဘဲ ရယူအသုံးပြုခဲ့တယ်ဆိုတဲ့ စွပ်စွဲချက်တွေ ထွက်ပေါ်လာခဲ့တာပါ။",
+   "file": "legacy/zuckerberg/voice/line_96_91f0b7.mp3",
+   "from": 16529,
+   "dur": 236
+  },
+  {
+   "n": 97,
+   "sec": 5,
+   "speaker": "N",
+   "text": "ဒီဖြစ်ရပ်ကြောင့် Facebook ရဲ့ ကိုယ်ရေးအချက်အလက် လုံခြုံရေးနဲ့ အသုံးပြုသူတွေအပေါ် တာဝန်ယူမှုတွေကို ကမ္ဘာတစ်ဝန်းက မေးခွန်းထုတ်လာခဲ့ကြပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_97_493c31.mp3",
+   "from": 16774,
+   "dur": 231
+  },
+  {
+   "n": 98,
+   "sec": 5,
+   "speaker": "N",
+   "text": "Zuckerberg ကိုလည်း အမေရိကန် ကွန်ဂရက်ရှေ့မှောက်မှာ လာရောက်ရှင်းလင်းဖို့ ခေါ်ယူခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_98_0e12fd.mp3",
+   "from": 17015,
+   "dur": 137
+  },
+  {
+   "n": 99,
+   "sec": 5,
+   "speaker": "N",
+   "text": "တစ်ချိန်တည်းမှာပဲ ကုမ္ပဏီရဲ့ ရှယ်ယာရှင်အချို့က Zuckerberg ရဲ့ Chairman ရာထူးကို ဖယ်ရှားဖို့နဲ့ ကုမ္ပဏီရဲ့ ဦးဆောင်မှုကို ပြောင်းလဲဖို့ တောင်းဆိုလာခဲ့ကြပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_99_321694.mp3",
+   "from": 17161,
+   "dur": 232
+  },
+  {
+   "n": 100,
+   "sec": 5,
+   "speaker": "N",
+   "text": "ဒါပေမဲ့ ဒီနေရာမှာ လူအများ မသိနိုင်တဲ့ အရေးကြီးတဲ့အချက်တစ်ခု ရှိနေပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_100_32ace4.mp3",
+   "from": 17402,
+   "dur": 115
+  },
+  {
+   "n": 101,
+   "sec": 5,
+   "speaker": "N",
+   "text": "Facebook ရဲ့ ရှယ်ယာပိုင်ဆိုင်မှုပုံစံဟာ သာမန်ကုမ္ပဏီတွေနဲ့ မတူပါဘူး။",
+   "file": "legacy/zuckerberg/voice/line_101_cb10cb.mp3",
+   "from": 17526,
+   "dur": 116
+  },
+  {
+   "n": 102,
+   "sec": 5,
+   "speaker": "N",
+   "text": "Zuckerberg ပိုင်ဆိုင်ထားတဲ့ Class B ရှယ်ယာတစ်စောင်ဟာ မဲပေးခွင့် ၁၀ မဲ ရှိပြီး Class A ရှယ်ယာတစ်စောင်ကတော့ မဲတစ်မဲပဲ ရှိပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_102_d3a261.mp3",
+   "from": 17652,
+   "dur": 223
+  },
+  {
+   "n": 103,
+   "sec": 5,
+   "speaker": "N",
+   "text": "အဲဒီစနစ်ကြောင့် သူဟာ ကုမ္ပဏီရဲ့ မဲပေးခွင့်အများစုကို ဆက်လက်ထိန်းချုပ်ထားနိုင်ခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_103_75eae5.mp3",
+   "from": 17884,
+   "dur": 154
+  },
+  {
+   "n": 104,
+   "sec": 5,
+   "speaker": "N",
+   "text": "ဒါကြောင့် ရှယ်ယာရှင်တွေက သူ့ရဲ့ ဦးဆောင်မှုကို ဝေဖန်တာ၊ Chairman ရာထူးကို ဖယ်ရှားဖို့ တောင်းဆိုတာတွေ ရှိခဲ့ပေမဲ့ သူ့ကို ရိုးရိုးရှင်းရှင်းနဲ့ ရာထူးက ဖယ်ရှားဖို့ မဖြစ်နိုင်ခဲ့ပါဘူး။",
+   "file": "legacy/zuckerberg/voice/line_104_0301ad.mp3",
+   "from": 18047,
+   "dur": 282
+  },
+  {
+   "n": 105,
+   "sec": 5,
+   "speaker": "N",
+   "text": "တကယ်တော့ ဒီလို မဲပေးခွင့်ကို အများစု ထိန်းချုပ်ထားနိုင်တဲ့ ဖွဲ့စည်းပုံဟာ Zuckerberg ကို ကုမ္ပဏီရဲ့ ရေရှည်ဆုံးဖြတ်ချက်တွေမှာ အလွန်ကြီးမားတဲ့ အာဏာပေးထားခဲ့တာပါ။",
+   "file": "legacy/zuckerberg/voice/line_105_57bf19.mp3",
+   "from": 18339,
+   "dur": 262
+  },
+  {
+   "n": 106,
+   "sec": 6,
+   "speaker": "N",
+   "text": "ဒီလိုနဲ့ ၂၀၂၁ ခုနှစ်မှာ Zuckerberg ဟာ နောက်ထပ် ကြီးမားတဲ့ ဆုံးဖြတ်ချက်တစ်ခုကို ချခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_106_0a840f.mp3",
+   "from": 18625,
+   "dur": 167
+  },
+  {
+   "n": 107,
+   "sec": 6,
+   "speaker": "N",
+   "text": "Facebook ကုမ္ပဏီရဲ့ အမည်ကို Meta လို့ ပြောင်းလဲခဲ့တာပါ။",
+   "file": "legacy/zuckerberg/voice/line_107_3d9d55.mp3",
+   "from": 18801,
+   "dur": 107
+  },
+  {
+   "n": 108,
+   "sec": 6,
+   "speaker": "N",
+   "text": "ဘာကြောင့်လဲဆိုတော့ သူဟာ Social Media Platform တွေထက် ပိုမိုကျယ်ပြန့်တဲ့ အနာဂတ်တစ်ခုကို မြင်နေခဲ့လို့ပါ။",
+   "file": "legacy/zuckerberg/voice/line_108_fb7f42.mp3",
+   "from": 18918,
+   "dur": 189
+  },
+  {
+   "n": 109,
+   "sec": 6,
+   "speaker": "N",
+   "text": "အဲဒါကတော့ Metaverse ဖြစ်ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_109_2fe8a0.mp3",
+   "from": 19116,
+   "dur": 60
+  },
+  {
+   "n": 110,
+   "sec": 6,
+   "speaker": "N",
+   "text": "လူတွေဟာ အင်တာနက်ကို ဖုန်းနဲ့ ကွန်ပျူတာကနေ ကြည့်ရှုရုံသာမက Virtual Reality နည်းပညာတွေကို အသုံးပြုပြီး ဒစ်ဂျစ်တယ်ကမ္ဘာထဲမှာ အချင်းချင်း တွေ့ဆုံနိုင်မယ့် အနာဂတ်တစ်ခုပါ။",
+   "file": "legacy/zuckerberg/voice/line_110_2eae3f.mp3",
+   "from": 19186,
+   "dur": 275
+  },
+  {
+   "n": 111,
+   "sec": 6,
+   "speaker": "N",
+   "text": "ဒီရည်မှန်းချက်အတွက် Meta ဟာ ဘီလီယံပေါင်းများစွာ ရင်းနှီးမြှုပ်နှံခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_111_79ce5b.mp3",
+   "from": 19470,
+   "dur": 107
+  },
+  {
+   "n": 112,
+   "sec": 6,
+   "speaker": "N",
+   "text": "ဒါပေမဲ့ Metaverse ဟာ သူမျှော်လင့်ထားသလို အရှိန်အဟုန်နဲ့ မကြီးထွားလာခဲ့ပါဘူး။",
+   "file": "legacy/zuckerberg/voice/line_112_4d1586.mp3",
+   "from": 19586,
+   "dur": 146
+  },
+  {
+   "n": 113,
+   "sec": 6,
+   "speaker": "N",
+   "text": "ကုမ္ပဏီအနေနဲ့ ကြီးမားတဲ့ ငွေကြေးဆုံးရှုံးမှုတွေနဲ့ ရင်ဆိုင်ခဲ့ရပြီး ဒီဆုံးဖြတ်ချက်အပေါ် ဝေဖန်မှုတွေလည်း ရှိလာခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_113_ace5b8.mp3",
+   "from": 19741,
+   "dur": 189
+  },
+  {
+   "n": 114,
+   "sec": 6,
+   "speaker": "N",
+   "text": "တစ်ဖက်မှာတော့ AI နည်းပညာတွေ အရှိန်အဟုန်နဲ့ တိုးတက်လာတဲ့အခါ Meta ဟာ ဒီနယ်ပယ်မှာလည်း ကြီးမားတဲ့ ရင်းနှီးမြှုပ်နှံမှုတွေ ပြုလုပ်လာခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_114_082b29.mp3",
+   "from": 19940,
+   "dur": 210
+  },
+  {
+   "n": 115,
+   "sec": 6,
+   "speaker": "N",
+   "text": "တစ်ချိန်က Harvard ကျောင်းသားတစ်ယောက် စတင်ဖန်တီးခဲ့တဲ့ Website လေးဟာ အခုဆိုရင် Social Media၊ Messaging၊ Virtual Reality နဲ့ Artificial Intelligence အထိ နယ်ပယ်အမျိုးမျိုးမှာ ပါဝင်နေတဲ့ နည်းပညာကုမ္ပဏီကြီးတစ်ခု ဖြစ်လာခဲ့ပါပြီ။",
+   "file": "legacy/zuckerberg/voice/line_115_79ff5e.mp3",
+   "from": 20159,
+   "dur": 369
+  },
+  {
+   "n": 116,
+   "sec": 7,
+   "speaker": "N",
+   "text": "Mark Zuckerberg ရဲ့ ဇာတ်လမ်းကို ပြန်ကြည့်လိုက်ရင် သူဟာ Facebook ကို စတင်ဖန်တီးခဲ့တဲ့ Programmer တစ်ယောက်ဆိုတာထက် ပိုပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_116_a93a18.mp3",
+   "from": 20552,
+   "dur": 210
+  },
+  {
+   "n": 117,
+   "sec": 7,
+   "speaker": "N",
+   "text": "သူဟာ လူတွေရဲ့ နည်းပညာအသုံးပြုပုံ ဘယ်လိုပြောင်းလဲလာနိုင်သလဲဆိုတာကို ကြိုတင်စဉ်းစားပြီး အဲဒီအပြောင်းအလဲတွေအတွက် ရင်းနှီးမြှုပ်နှံခဲ့တဲ့ စီးပွားရေးလုပ်ငန်းရှင်တစ်ယောက်လည်း ဖြစ်ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_117_e19001.mp3",
+   "from": 20772,
+   "dur": 282
+  },
+  {
+   "n": 118,
+   "sec": 7,
+   "speaker": "N",
+   "text": "Instagram ကို ဝယ်ယူခဲ့တဲ့အချိန်မှာ Facebook ဟာ အင်အားကြီးနေပါပြီ။",
+   "file": "legacy/zuckerberg/voice/line_118_1fe0e5.mp3",
+   "from": 21063,
+   "dur": 120
+  },
+  {
+   "n": 119,
+   "sec": 7,
+   "speaker": "N",
+   "text": "WhatsApp ကို ဝယ်ယူခဲ့တဲ့အချိန်မှာလည်း သူ့ရဲ့ ကုမ္ပဏီဟာ ကမ္ဘာ့အကြီးဆုံး နည်းပညာကုမ္ပဏီတွေထဲက တစ်ခု ဖြစ်နေပါပြီ။",
+   "file": "legacy/zuckerberg/voice/line_119_d47cc3.mp3",
+   "from": 21193,
+   "dur": 184
+  },
+  {
+   "n": 120,
+   "sec": 7,
+   "speaker": "N",
+   "text": "ဒါပေမဲ့ သူဟာ အဲဒီအောင်မြင်မှုတွေနဲ့ပဲ ကျေနပ်မနေခဲ့ပါဘူး။",
+   "file": "legacy/zuckerberg/voice/line_120_00f7e2.mp3",
+   "from": 21387,
+   "dur": 111
+  },
+  {
+   "n": 121,
+   "sec": 7,
+   "speaker": "N",
+   "text": "အနာဂတ်မှာ လူတွေ ဘယ်လိုဆက်သွယ်ကြမလဲ၊ ဘယ်လိုနည်းပညာတွေကို အသုံးပြုလာကြမလဲဆိုတာကို အမြဲတမ်း စဉ်းစားပြီး လောင်းကြေးထပ်ခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_121_7ea47f.mp3",
+   "from": 21507,
+   "dur": 218
+  },
+  {
+   "n": 122,
+   "sec": 7,
+   "speaker": "N",
+   "text": "သူ့ရဲ့ ဆုံးဖြတ်ချက်တိုင်း မှန်ကန်ခဲ့တာတော့ မဟုတ်ပါဘူး။",
+   "file": "legacy/zuckerberg/voice/line_122_5e7306.mp3",
+   "from": 21734,
+   "dur": 85
+  },
+  {
+   "n": 123,
+   "sec": 7,
+   "speaker": "N",
+   "text": "Metaverse လို စီမံကိန်းတွေမှာ အခက်အခဲတွေ ရှိခဲ့သလို Facebook ရဲ့ ကိုယ်ရေးအချက်အလက်နဲ့ ဈေးကွက်ယှဉ်ပြိုင်မှုဆိုင်ရာ ပြဿနာတွေကလည်း သူ့ရဲ့ အောင်မြင်မှုနောက်ကွယ်မှာ အမြဲရှိနေခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_123_b04bb8.mp3",
+   "from": 21829,
+   "dur": 275
+  },
+  {
+   "n": 124,
+   "sec": 7,
+   "speaker": "N",
+   "text": "ဒါပေမဲ့ အချက်တစ်ခုကတော့ ငြင်းလို့မရပါဘူး။",
+   "file": "legacy/zuckerberg/voice/line_124_f086fa.mp3",
+   "from": 22113,
+   "dur": 90
+  },
+  {
+   "n": 125,
+   "sec": 7,
+   "speaker": "N",
+   "text": "တစ်ချိန်က တက္ကသိုလ်ကျောင်းသားတွေအတွက် Website တစ်ခု ဖန်တီးခဲ့တဲ့ လူငယ်တစ်ယောက်ဟာ ဒီနေ့မှာ ကမ္ဘာတစ်ဝန်းက လူတွေရဲ့ နေ့စဉ်ဘဝနဲ့ ဆက်သွယ်ရေးပုံစံကို ပြောင်းလဲပေးနိုင်ခဲ့သူ ဖြစ်လာခဲ့ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_125_529c53.mp3",
+   "from": 22212,
+   "dur": 287
+  },
+  {
+   "n": 126,
+   "sec": 7,
+   "speaker": "N",
+   "text": "ဒါဆို Mark Zuckerberg ရဲ့ အောင်မြင်မှုဟာ Facebook ကို ဖန်တီးနိုင်ခဲ့တာကြောင့်လား။",
+   "file": "legacy/zuckerberg/voice/line_126_e91a20.mp3",
+   "from": 22509,
+   "dur": 146
+  },
+  {
+   "n": 127,
+   "sec": 7,
+   "speaker": "N",
+   "text": "ဒါမှမဟုတ် အနာဂတ်မှာ ဘယ်လိုပြောင်းလဲမှုတွေ ဖြစ်လာမလဲဆိုတာကို ကြိုတင်တွက်ဆပြီး မှန်ကန်တဲ့အချိန်မှာ ဆုံးဖြတ်ချက်တွေ ချနိုင်ခဲ့တာကြောင့်လား။",
+   "file": "legacy/zuckerberg/voice/line_127_0c4d64.mp3",
+   "from": 22664,
+   "dur": 223
+  },
+  {
+   "n": 128,
+   "sec": 7,
+   "speaker": "N",
+   "text": "ဒါကတော့ ပြန်လည်စဉ်းစားကြည့်စရာ မေးခွန်းတစ်ခုပဲဖြစ်ပါတယ်။",
+   "file": "legacy/zuckerberg/voice/line_128_c3dcde.mp3",
+   "from": 22897,
+   "dur": 103
+  }
+ ]
+}
